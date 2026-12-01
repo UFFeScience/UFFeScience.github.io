@@ -2,6 +2,40 @@
   "version": 1,
   "posts": [
     {
+      "id": "7533528810764328960",
+      "originalPostId": "7533528810764328960",
+      "slug": "uffescience-research-group-at-bsb-2026-7533528810764328960",
+      "title": "🧬 UFFeScience Research Group at BSB 2026!",
+      "text": "🧬 UFFeScience Research Group at BSB 2026!\n\nToday Layse Gomes Castro presented the paper \"A Workflow for Automated Cell-Type Annotation in scRNA-seq Using LLMs and Graph-Based Community Detection\" at the Brazilian Symposium on Bioinformatics (BSB 2026), at USP Ribeirão Preto. Great job, Layse! 👏\n\nCell-type annotation is still one of the most manual, expertise-heavy steps in single-cell RNA-seq analysis. In this work, we propose CellLens+, a workflow that combines graph-based community detection with deterministic molecular inference. LLMs help interpret the results semantically, grounded in the literature, rather than predicting cell types on their own.\n\nJoint work with João Vitor Moraes and Prof. Daniel de Oliveira, from the UFFeScience Research Group at the Instituto de Computação UFF. Thanks to the BSB 2026 organizers for a great symposium!\n\n#BSB2026 #Bioinformatics #SingleCell #scRNAseq #LLM #GraphAnalytics #UFF #eScience",
+      "date": "2026-12-01T13:53:54.683Z",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533528809409601536",
+      "tag": "Publicação",
+      "author": {
+        "name": "UFFeScience Research Group",
+        "url": "https://www.linkedin.com/company/uffescience-research-group/posts",
+        "remoteAvatar": "https://media.licdn.com/dms/image/v2/D4D0BAQGqr9uPTv6wNQ/company-logo_400_400/B4DZk2t6GFJAAY-/0/1757559628542?e=1797465600&v=beta&t=ZrAmQo6c3uIWBhywkbzqlegaXcu2ESpHV5qH1UHXKo8",
+        "avatar": "/media/e42f886c1805e6a8db4e91ef9944.jpg"
+      },
+      "originalAuthor": null,
+      "sourceIds": [
+        "group"
+      ],
+      "remoteImages": [
+        "https://media.licdn.com/dms/image/v2/D4D22AQEdSuIvsvjiuw/feedshare-image-high-res/B4DaIx4h80J8AU-/0/1796133232821?e=1797465600&v=beta&t=ejC9bsmji26tPfQxjI0I63s6Uqx3PVlJvLJjJarB1Ao",
+        "https://media.licdn.com/dms/image/v2/D4D22AQHSxtUxz-ik8g/feedshare-image-high-res/B4DaIx4h8jGQAQ-/0/1796133232859?e=1797465600&v=beta&t=Nm2wzPU8C-6N6K6WMS8H8FLsU2s9TokO3ixXExJtd10"
+      ],
+      "images": [
+        "/media/244b3e546955d6c5441295b19908.jpg",
+        "/media/eb51e53d467069dc72dd829e56d2.jpg"
+      ],
+      "cover": "/media/244b3e546955d6c5441295b19908.jpg",
+      "engagement": {
+        "likes": 6,
+        "comments": 0,
+        "shares": 2
+      }
+    },
+    {
       "id": "7531811747620593665",
       "originalPostId": "7531811747620593665",
       "slug": "uffescience-research-group-at-tomorrow-blue-economy-niteroi-7531811747620593665",
@@ -62,7 +96,7 @@
       ],
       "cover": "/media/6b47cef027dde16648038b19a154.jpg",
       "engagement": {
-        "likes": 38,
+        "likes": 39,
         "comments": 1,
         "shares": 5
       }
@@ -4657,14 +4691,14 @@
       "id": "group",
       "name": "UFFeScience Research Group",
       "url": "https://www.linkedin.com/company/uffescience-research-group",
-      "runId": "iPP3nje5gZBtajXTG",
-      "datasetId": "YrDyIMxYUmp1WwpSM",
-      "collectedAt": "2026-11-30T13:01:08.823Z",
+      "runId": "IUagehkfOEEIP5ty5",
+      "datasetId": "hc3Unl7C6p84Xn7E5",
+      "collectedAt": "2026-12-01T14:21:00.261Z",
       "status": "success",
-      "received": 4,
+      "received": 5,
       "limitReached": false
     }
   ],
-  "lastCheckedAt": "2026-11-30T13:01:13.770Z",
-  "lastCollectedAt": "2026-11-30T13:01:08.823Z"
+  "lastCheckedAt": "2026-12-01T14:21:04.848Z",
+  "lastCollectedAt": "2026-12-01T14:21:00.261Z"
 }
