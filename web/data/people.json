@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T14:20:50.911574+00:00",
+  "fetchedAt": "2026-12-03T00:03:51.430028+00:00",
   "daniel": {
     "id": "daniel",
     "name": "Daniel de Oliveira",
@@ -57,16 +57,6 @@
       "links": [],
       "current": true,
       "image": "/media/fb87da94da1ec57fb28bc49a5358.jpg"
-    },
-    {
-      "id": "a17baca66e0a9ab9",
-      "name": "Aline Lima",
-      "imageUrl": "https://danielcmo.github.io/arquivos/AlineLima.jpeg",
-      "url": "https://danielcmo.github.io/li.html",
-      "linkKind": "source",
-      "links": [],
-      "current": true,
-      "image": "/media/4361c8e658369eafe9a15fe9d639.jpg"
     },
     {
       "id": "d0969ded2385a504",
@@ -209,62 +199,17 @@
       "image": "/media/0b828a303bc4f2db83d754830e23.jpg"
     },
     {
-      "id": "331963ad0353f665",
-      "name": "Juliana Moura",
-      "imageUrl": "https://danielcmo.github.io/arquivos/Juliana.jpeg",
-      "url": "https://danielcmo.github.io/li.html",
-      "linkKind": "source",
-      "links": [],
-      "current": true,
-      "image": "/media/e4222ca96c92ec773e1bbf5db2a7.jpg"
-    },
-    {
-      "id": "fd78f8f9d4b38657",
-      "name": "Alonso Brêda Bassin",
-      "imageUrl": "https://danielcmo.github.io/arquivos/Alonso.jpeg",
-      "url": "https://danielcmo.github.io/li.html",
-      "linkKind": "source",
-      "links": [],
-      "current": true,
-      "image": "/media/47e3054de7da81ab414ac52522bc.jpg"
-    },
-    {
-      "id": "9ed09f12574b4eae",
-      "name": "Miguel Jehle",
-      "imageUrl": "https://danielcmo.github.io/arquivos/Miguel.jpeg",
-      "url": "https://danielcmo.github.io/li.html",
-      "linkKind": "source",
-      "links": [],
-      "current": true,
-      "image": "/media/c027f0f43dae0025da44009eab5b.jpg"
-    },
-    {
-      "id": "0c18ee7ce1d550a7",
-      "name": "Mathews Vaz Reis",
-      "imageUrl": "https://danielcmo.github.io/arquivos/question.jpg",
-      "url": "https://danielcmo.github.io/li.html",
-      "linkKind": "source",
-      "links": [],
-      "current": true,
-      "image": "/media/6e4c3b4dfc9219183b007106f029.jpg"
-    },
-    {
-      "id": "d3db0f4295310a30",
-      "name": "Rodrigo Teixeira",
-      "imageUrl": "https://danielcmo.github.io/arquivos/RodrigoTeixeira.webp",
-      "url": "https://danielcmo.github.io/li.html",
-      "linkKind": "source",
-      "links": [],
-      "current": true,
-      "image": "/media/d51eb0f32dcfe348f1cdd4463bf4.webp"
-    },
-    {
       "id": "d66aba7abf653c4a",
       "name": "Marcello Willians Messina Ribeiro",
       "imageUrl": "https://danielcmo.github.io/arquivos/Marcello.jpeg",
-      "url": "https://danielcmo.github.io/li.html",
-      "linkKind": "source",
-      "links": [],
+      "url": "https://www.ic.uff.br/wp-content/tesesedissertacoes/frontend-tesesdissertacoes/download.php?id=1361.pdf&tipo=trabalho",
+      "linkKind": "work",
+      "links": [
+        {
+          "label": "Uma Abordagem para Escalonamento de Workflows Científicos em Ambientes de Nuvem Híbridos VM-Serverless",
+          "url": "https://www.ic.uff.br/wp-content/tesesedissertacoes/frontend-tesesdissertacoes/download.php?id=1361.pdf&tipo=trabalho"
+        }
+      ],
       "current": false,
       "image": "/media/221c0fbe1e092273582166a1901c.jpg"
     },
@@ -924,6 +869,76 @@
       "image": "/media/d2f7ecbf0c0e4e97d76435567866.jpg"
     },
     {
+      "id": "331963ad0353f665",
+      "name": "Juliana Moura",
+      "imageUrl": "https://danielcmo.github.io/arquivos/Juliana.jpeg",
+      "url": "https://danielcmo.github.io/li.html",
+      "linkKind": "source",
+      "links": [],
+      "current": false,
+      "image": "/media/e4222ca96c92ec773e1bbf5db2a7.jpg"
+    },
+    {
+      "id": "3b2d98ab94e03f48",
+      "name": "Alonso Bassini",
+      "imageUrl": "https://danielcmo.github.io/arquivos/Alonso.jpeg",
+      "url": "https://danielcmo.github.io/li.html",
+      "linkKind": "source",
+      "links": [],
+      "current": false,
+      "image": "/media/47e3054de7da81ab414ac52522bc.jpg"
+    },
+    {
+      "id": "9ed09f12574b4eae",
+      "name": "Miguel Jehle",
+      "imageUrl": "https://danielcmo.github.io/arquivos/Miguel.jpeg",
+      "url": "https://danielcmo.github.io/li.html",
+      "linkKind": "source",
+      "links": [],
+      "current": false,
+      "image": "/media/c027f0f43dae0025da44009eab5b.jpg"
+    },
+    {
+      "id": "8ca27105640bd683",
+      "name": "Rodrigo Balonecker Arakaki",
+      "imageUrl": "https://danielcmo.github.io/arquivos/arakaki.jpeg",
+      "url": "https://danielcmo.github.io/li.html",
+      "linkKind": "source",
+      "links": [],
+      "current": false,
+      "image": "/media/853cb475a087a07190196c1be915.jpg"
+    },
+    {
+      "id": "0c18ee7ce1d550a7",
+      "name": "Mathews Vaz Reis",
+      "imageUrl": "https://danielcmo.github.io/arquivos/mathews.jpeg",
+      "url": "https://danielcmo.github.io/li.html",
+      "linkKind": "source",
+      "links": [],
+      "current": false,
+      "image": "/media/9a40ce35a8a6102cefbab07aa3c2.jpg"
+    },
+    {
+      "id": "d5a1068754dd269f",
+      "name": "Camila Ferrari",
+      "imageUrl": "https://danielcmo.github.io/arquivos/CamilaCanellas.jpeg",
+      "url": "https://danielcmo.github.io/li.html",
+      "linkKind": "source",
+      "links": [],
+      "current": false,
+      "image": "/media/bd56d0c7cc5ae124f94764c1a215.jpg"
+    },
+    {
+      "id": "d3db0f4295310a30",
+      "name": "Rodrigo Teixeira",
+      "imageUrl": "https://danielcmo.github.io/arquivos/RodrigoTeixeira.webp",
+      "url": "https://danielcmo.github.io/li.html",
+      "linkKind": "source",
+      "links": [],
+      "current": false,
+      "image": "/media/d51eb0f32dcfe348f1cdd4463bf4.webp"
+    },
+    {
       "id": "c200902c74290715",
       "name": "Lylian Pacheco",
       "imageUrl": "https://danielcmo.github.io/arquivos/Lylian.jpeg",
@@ -1152,16 +1167,6 @@
       "links": [],
       "current": false,
       "image": "/media/354708b6104e41b0a194bd0d78ab.jpg"
-    },
-    {
-      "id": "d5a1068754dd269f",
-      "name": "Camila Ferrari",
-      "imageUrl": "https://danielcmo.github.io/arquivos/CamilaFerrari.jpeg",
-      "url": "https://danielcmo.github.io/li.html",
-      "linkKind": "source",
-      "links": [],
-      "current": false,
-      "image": "/media/179d96ec83414810ec0292161f21.jpg"
     },
     {
       "id": "1487f6ef96360389",

@@ -632,7 +632,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:35.412Z"
+      "fetchedAt": "2026-12-03T00:03:35.082Z"
     },
     "akoflow": {
       "contributors": [
@@ -1966,7 +1966,7 @@
       ],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:34.390Z"
+      "fetchedAt": "2026-12-03T00:03:34.197Z"
     },
     "akoflow-examples": {
       "contributors": [
@@ -3280,7 +3280,7 @@
       ],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:33.397Z"
+      "fetchedAt": "2026-12-03T00:03:32.988Z"
     },
     "akoflow-desktop": {
       "contributors": [
@@ -3311,7 +3311,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:35.608Z"
+      "fetchedAt": "2026-12-03T00:03:35.326Z"
     },
     "sscad-2026": {
       "contributors": [
@@ -3324,14 +3324,14 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:35.099Z"
+      "fetchedAt": "2026-12-03T00:03:34.728Z"
     },
     "flexe_plus": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:35.721Z"
+      "fetchedAt": "2026-12-03T00:03:35.388Z"
     },
     "FedObserve": {
       "contributors": [
@@ -3344,7 +3344,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:36.221Z"
+      "fetchedAt": "2026-12-03T00:03:35.802Z"
     },
     "anchor": {
       "contributors": [
@@ -3357,7 +3357,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:32.726Z"
+      "fetchedAt": "2026-12-03T00:03:32.412Z"
     },
     "phylotreeminer": {
       "contributors": [
@@ -3367,17 +3367,31 @@
           "profileUrl": "https://github.com/JohKemPo"
         }
       ],
-      "updates": [],
+      "updates": [
+        {
+          "id": "28923189919",
+          "project": "phylotreeminer",
+          "repoUrl": "https://github.com/UFFeScience/phylotreeminer",
+          "actor": "JohKemPo",
+          "avatar": "https://avatars.githubusercontent.com/u/74382074?",
+          "profileUrl": "https://github.com/JohKemPo",
+          "action": "updated the project",
+          "title": "",
+          "url": "https://github.com/UFFeScience/phylotreeminer",
+          "category": "Development",
+          "date": "2026-12-02T01:43:24Z"
+        }
+      ],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:32.732Z"
+      "fetchedAt": "2026-12-03T00:03:32.357Z"
     },
     "jidm-analysis": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:36.169Z"
+      "fetchedAt": "2026-12-03T00:03:35.830Z"
     },
     "triptych": {
       "contributors": [
@@ -3390,7 +3404,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:36.532Z"
+      "fetchedAt": "2026-12-03T00:03:36.201Z"
     },
     "UTK-PROV": {
       "contributors": [
@@ -3403,7 +3417,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:36.576Z"
+      "fetchedAt": "2026-12-03T00:03:36.175Z"
     },
     "denethor": {
       "contributors": [
@@ -3448,14 +3462,14 @@
       ],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:34.133Z"
+      "fetchedAt": "2026-12-03T00:03:33.783Z"
     },
     "llm-clinical-analysis": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:36.809Z"
+      "fetchedAt": "2026-12-03T00:03:36.562Z"
     },
     "MemoirGRASP": {
       "contributors": [
@@ -3468,7 +3482,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:36.994Z"
+      "fetchedAt": "2026-12-03T00:03:36.582Z"
     },
     ".github": {
       "contributors": [
@@ -3481,7 +3495,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:37.171Z"
+      "fetchedAt": "2026-12-03T00:03:37.031Z"
     },
     "akoflow-example-wf-etl-clothing": {
       "contributors": [
@@ -3494,7 +3508,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:37.352Z"
+      "fetchedAt": "2026-12-03T00:03:36.996Z"
     },
     "akoflow-driver-dataverse-uploader": {
       "contributors": [
@@ -3507,7 +3521,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:37.776Z"
+      "fetchedAt": "2026-12-03T00:03:37.520Z"
     },
     "protector": {
       "contributors": [
@@ -3520,7 +3534,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:37.855Z"
+      "fetchedAt": "2026-12-03T00:03:37.436Z"
     },
     "akoflow-driver-gcs-uploader": {
       "contributors": [
@@ -3533,7 +3547,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:38.130Z"
+      "fetchedAt": "2026-12-03T00:03:37.814Z"
     },
     "akoflow-driver-s3-uploader": {
       "contributors": [
@@ -3546,7 +3560,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:38.154Z"
+      "fetchedAt": "2026-12-03T00:03:37.937Z"
     },
     "-PROVGov-SoS": {
       "contributors": [],
@@ -3599,7 +3613,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:38.550Z"
+      "fetchedAt": "2026-12-03T00:03:38.433Z"
     },
     "SciCumulus": {
       "contributors": [
@@ -3612,7 +3626,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:38.455Z"
+      "fetchedAt": "2026-12-03T00:03:38.136Z"
     },
     "akorunner": {
       "contributors": [
@@ -3651,7 +3665,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:38.773Z"
+      "fetchedAt": "2026-12-03T00:03:38.638Z"
     },
     "cyclops": {
       "contributors": [
@@ -3674,7 +3688,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:39.241Z"
+      "fetchedAt": "2026-12-03T00:03:39.188Z"
     },
     "arani": {
       "contributors": [
@@ -3687,7 +3701,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:39.096Z"
+      "fetchedAt": "2026-12-03T00:03:38.976Z"
     },
     "CrimeDashboard": {
       "contributors": [
@@ -3718,7 +3732,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:39.727Z"
+      "fetchedAt": "2026-12-03T00:03:39.505Z"
     },
     "dlprov": {
       "contributors": [
@@ -3731,7 +3745,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:39.590Z"
+      "fetchedAt": "2026-12-03T00:03:39.921Z"
     },
     "Flower-PROV": {
       "contributors": [
@@ -3749,7 +3763,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:39.931Z"
+      "fetchedAt": "2026-12-03T00:03:39.945Z"
     },
     "marin": {
       "contributors": [
@@ -3762,7 +3776,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:40.119Z"
+      "fetchedAt": "2026-12-03T00:03:40.428Z"
     },
     "lsst-uff": {
       "contributors": [
@@ -3787,21 +3801,21 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:40.240Z"
+      "fetchedAt": "2026-12-03T00:03:40.270Z"
     },
     "okinawa": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:40.438Z"
+      "fetchedAt": "2026-12-03T00:03:40.764Z"
     },
     "GRASPCC-LB": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:40.580Z"
+      "fetchedAt": "2026-12-03T00:03:40.789Z"
     },
     "MAESTRO": {
       "contributors": [
@@ -3814,7 +3828,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:40.948Z"
+      "fetchedAt": "2026-12-03T00:03:41.242Z"
     },
     "REPLACE": {
       "contributors": [
@@ -3832,7 +3846,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:40.922Z"
+      "fetchedAt": "2026-12-03T00:03:41.436Z"
     },
     "NMFSt.P": {
       "contributors": [
@@ -3850,7 +3864,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:41.272Z"
+      "fetchedAt": "2026-12-03T00:03:41.764Z"
     },
     "SAMbA": {
       "contributors": [
@@ -3873,7 +3887,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:41.469Z"
+      "fetchedAt": "2026-12-03T00:03:41.935Z"
     },
     "SambA-SciPhy": {
       "contributors": [
@@ -3891,7 +3905,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:41.616Z"
+      "fetchedAt": "2026-12-03T00:03:42.135Z"
     },
     "ALTES": {
       "contributors": [
@@ -3909,7 +3923,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:41.818Z"
+      "fetchedAt": "2026-12-03T00:03:42.428Z"
     },
     "instructor": {
       "contributors": [
@@ -3935,7 +3949,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:41.979Z"
+      "fetchedAt": "2026-12-03T00:03:42.492Z"
     },
     "TiME": {
       "contributors": [
@@ -3948,7 +3962,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:42.175Z"
+      "fetchedAt": "2026-12-03T00:03:43.006Z"
     },
     "CrimeRoutes": {
       "contributors": [],
@@ -3962,7 +3976,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:42.526Z"
+      "fetchedAt": "2026-12-03T00:03:43.335Z"
     },
     "DfAnalyzer": {
       "contributors": [
@@ -3980,7 +3994,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:42.681Z"
+      "fetchedAt": "2026-12-03T00:03:43.040Z"
     },
     "Hurricane": {
       "contributors": [
@@ -3993,7 +4007,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:42.851Z"
+      "fetchedAt": "2026-12-03T00:03:43.306Z"
     },
     "Polyflow": {
       "contributors": [
@@ -4006,7 +4020,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:42.991Z"
+      "fetchedAt": "2026-12-03T00:03:43.658Z"
     },
     "bioprov": {
       "contributors": [
@@ -4024,14 +4038,14 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:43.203Z"
+      "fetchedAt": "2026-12-03T00:03:45.616Z"
     },
     "newscollab": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:43.380Z"
+      "fetchedAt": "2026-12-03T00:03:44.022Z"
     },
     "ReASSIgN": {
       "contributors": [
@@ -4044,7 +4058,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:43.561Z"
+      "fetchedAt": "2026-12-03T00:03:44.325Z"
     },
     "orbiter": {
       "contributors": [
@@ -4057,14 +4071,14 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:43.947Z"
+      "fetchedAt": "2026-12-03T00:03:44.866Z"
     },
     "dimply": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:44.208Z"
+      "fetchedAt": "2026-12-03T00:03:45.687Z"
     },
     "diversity_browsing": {
       "contributors": [
@@ -4077,7 +4091,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:44.085Z"
+      "fetchedAt": "2026-12-03T00:03:45.381Z"
     },
     "uff_snap": {
       "contributors": [],
@@ -4091,7 +4105,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:44.435Z"
+      "fetchedAt": "2026-12-03T00:03:45.957Z"
     },
     "OntoExpLine": {
       "contributors": [
@@ -4104,7 +4118,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:44.553Z"
+      "fetchedAt": "2026-12-03T00:03:46.116Z"
     },
     "LetItRain": {
       "contributors": [
@@ -4130,7 +4144,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:44.748Z"
+      "fetchedAt": "2026-12-03T00:03:46.430Z"
     },
     "POStURE": {
       "contributors": [
@@ -4148,7 +4162,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:44.861Z"
+      "fetchedAt": "2026-12-03T00:03:46.575Z"
     },
     "Phenomanager": {
       "contributors": [
@@ -4161,7 +4175,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:45.174Z"
+      "fetchedAt": "2026-12-03T00:03:46.827Z"
     },
     "OFIP": {
       "contributors": [],
@@ -4181,7 +4195,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:45.499Z"
+      "fetchedAt": "2026-12-03T00:03:47.153Z"
     },
     "Wf-GPU": {
       "contributors": [
@@ -4199,14 +4213,14 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:45.299Z"
+      "fetchedAt": "2026-12-03T00:03:46.979Z"
     },
     "LDA-DB": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:45.640Z"
+      "fetchedAt": "2026-12-03T00:03:47.304Z"
     },
     "Myria": {
       "contributors": [
@@ -4219,14 +4233,14 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:45.849Z"
+      "fetchedAt": "2026-12-03T00:03:47.502Z"
     },
     "SciManager": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:46.157Z"
+      "fetchedAt": "2026-12-03T00:03:47.946Z"
     },
     "PRELUDE": {
       "contributors": [
@@ -4239,7 +4253,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:46.238Z"
+      "fetchedAt": "2026-12-03T00:03:47.864Z"
     },
     "Df-ASet": {
       "contributors": [
@@ -4252,7 +4266,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:46.491Z"
+      "fetchedAt": "2026-12-03T00:03:48.282Z"
     },
     "Tennis-Analytics": {
       "contributors": [
@@ -4265,7 +4279,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:46.624Z"
+      "fetchedAt": "2026-12-03T00:03:48.323Z"
     },
     "C-ParGRES": {
       "contributors": [
@@ -4278,14 +4292,14 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:46.814Z"
+      "fetchedAt": "2026-12-03T00:03:48.562Z"
     },
     "OPTIC": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:47.117Z"
+      "fetchedAt": "2026-12-03T00:03:48.858Z"
     },
     "CRiMINaL": {
       "contributors": [
@@ -4303,14 +4317,14 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:47.463Z"
+      "fetchedAt": "2026-12-03T00:03:48.993Z"
     },
     "FTT": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:47.810Z"
+      "fetchedAt": "2026-12-03T00:03:49.320Z"
     },
     "Cognitive-Game-Analytics": {
       "contributors": [
@@ -4323,21 +4337,21 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:47.688Z"
+      "fetchedAt": "2026-12-03T00:03:49.256Z"
     },
     "FFT": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:48.050Z"
+      "fetchedAt": "2026-12-03T00:03:49.605Z"
     },
     "CognitiveTraining": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:48.182Z"
+      "fetchedAt": "2026-12-03T00:03:49.646Z"
     },
     "Systematic-Mapping-of-Software-Requirements-Negotiation-Techniques": {
       "contributors": [
@@ -4350,7 +4364,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:48.549Z"
+      "fetchedAt": "2026-12-03T00:03:49.971Z"
     },
     "PredFail": {
       "contributors": [
@@ -4363,14 +4377,14 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:48.558Z"
+      "fetchedAt": "2026-12-03T00:03:50.002Z"
     },
     "Tupi": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:48.930Z"
+      "fetchedAt": "2026-12-03T00:03:50.283Z"
     },
     "SciAgile": {
       "contributors": [
@@ -4388,7 +4402,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:49.005Z"
+      "fetchedAt": "2026-12-03T00:03:50.397Z"
     },
     "Spielzyklus": {
       "contributors": [
@@ -4401,7 +4415,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:49.284Z"
+      "fetchedAt": "2026-12-03T00:03:50.609Z"
     },
     "ParGRES": {
       "contributors": [
@@ -4414,7 +4428,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:49.555Z"
+      "fetchedAt": "2026-12-03T00:03:50.902Z"
     },
     "gawa": {
       "contributors": [
@@ -4503,7 +4517,7 @@
       ],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:35.157Z"
+      "fetchedAt": "2026-12-03T00:03:34.935Z"
     },
     "akoflow-community-explorer": {
       "contributors": [
@@ -5648,7 +5662,7 @@
       ],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:33.565Z"
+      "fetchedAt": "2026-12-03T00:03:33.139Z"
     },
     "PROVGov-SoS": {
       "contributors": [
@@ -5675,8 +5689,8 @@
       ],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-02T10:52:34.546Z"
+      "fetchedAt": "2026-12-03T00:03:34.201Z"
     }
   },
-  "fetchedAt": "2026-12-02T10:52:49.555Z"
+  "fetchedAt": "2026-12-03T00:03:50.902Z"
 }
