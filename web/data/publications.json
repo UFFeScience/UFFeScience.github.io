@@ -30,9 +30,9 @@
       ],
       "cover": "/media/d5e17c7ce8743d59f446d7e7688a.jpg",
       "engagement": {
-        "likes": 2,
-        "comments": 0,
-        "shares": 1
+        "likes": 24,
+        "comments": 1,
+        "shares": 5
       }
     },
     {
@@ -64,9 +64,9 @@
       ],
       "cover": "/media/7a469e22c387e2cfa561484631db.jpg",
       "engagement": {
-        "likes": 9,
+        "likes": 18,
         "comments": 1,
-        "shares": 1
+        "shares": 4
       }
     },
     {
@@ -98,7 +98,7 @@
       ],
       "cover": "/media/244b3e546955d6c5441295b19908.jpg",
       "engagement": {
-        "likes": 14,
+        "likes": 16,
         "comments": 0,
         "shares": 2
       }
@@ -130,7 +130,7 @@
       ],
       "cover": "/media/0e05954225d3a99b4a12b070add2.jpg",
       "engagement": {
-        "likes": 41,
+        "likes": 42,
         "comments": 2,
         "shares": 2
       }
@@ -164,7 +164,7 @@
       ],
       "cover": "/media/6b47cef027dde16648038b19a154.jpg",
       "engagement": {
-        "likes": 39,
+        "likes": 40,
         "comments": 1,
         "shares": 5
       }
@@ -198,7 +198,7 @@
       ],
       "cover": "/media/60c388aea37ede74c8b83010913b.jpg",
       "engagement": {
-        "likes": 31,
+        "likes": 32,
         "comments": 0,
         "shares": 1
       }
@@ -230,9 +230,9 @@
       ],
       "cover": "/media/9efe466e385e363618ded62a5836.jpg",
       "engagement": {
-        "likes": 101,
+        "likes": 102,
         "comments": 1,
-        "shares": 2
+        "shares": 3
       }
     },
     {
@@ -4759,14 +4759,14 @@
       "id": "group",
       "name": "UFFeScience Research Group",
       "url": "https://www.linkedin.com/company/uffescience-research-group",
-      "runId": "xLrluoubVEJVgMYPy",
-      "datasetId": "217dQ9PBY50JWvidy",
-      "collectedAt": "2026-12-03T14:57:54.721Z",
+      "runId": "ilpAhN5dJFBcM8Wsc",
+      "datasetId": "T43TYt6gFDI9X4Jfs",
+      "collectedAt": "2026-12-07T13:01:19.422Z",
       "status": "success",
       "received": 7,
       "limitReached": false
     }
   ],
-  "lastCheckedAt": "2026-12-03T14:57:55.764Z",
-  "lastCollectedAt": "2026-12-03T14:57:54.721Z"
+  "lastCheckedAt": "2026-12-07T13:01:19.804Z",
+  "lastCollectedAt": "2026-12-07T13:01:19.422Z"
 }
