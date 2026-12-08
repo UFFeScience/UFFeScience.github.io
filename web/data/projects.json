@@ -1,18 +1,25 @@
 {
   "repos": [
     {
-      "name": "akoflow-community-explorer",
-      "description": "Research backlog for reproducible scientific workflows proposed for AkôFlow Community Explorer",
-      "html_url": "https://github.com/UFFeScience/akoflow-community-explorer",
-      "stargazers_count": 0,
-      "pushed_at": "2026-12-07T12:09:36Z"
+      "name": "marin",
+      "description": null,
+      "html_url": "https://github.com/UFFeScience/marin",
+      "stargazers_count": 5,
+      "pushed_at": "2026-12-08T00:01:24Z"
     },
     {
       "name": "akoflow-examples",
       "description": "Runnable workflows, showcase assets, and experiment tooling for AkôFlow.",
       "html_url": "https://github.com/UFFeScience/akoflow-examples",
       "stargazers_count": 0,
-      "pushed_at": "2026-12-07T12:09:36Z"
+      "pushed_at": "2026-12-07T20:27:43Z"
+    },
+    {
+      "name": "akoflow-community-explorer",
+      "description": "Research backlog for reproducible scientific workflows proposed for AkôFlow Community Explorer",
+      "html_url": "https://github.com/UFFeScience/akoflow-community-explorer",
+      "stargazers_count": 0,
+      "pushed_at": "2026-12-07T19:17:32Z"
     },
     {
       "name": "akoflow",
@@ -223,13 +230,6 @@
       "html_url": "https://github.com/UFFeScience/Flower-PROV",
       "stargazers_count": 12,
       "pushed_at": "2025-04-01T03:25:52Z"
-    },
-    {
-      "name": "marin",
-      "description": null,
-      "html_url": "https://github.com/UFFeScience/marin",
-      "stargazers_count": 5,
-      "pushed_at": "2024-12-17T22:56:24Z"
     },
     {
       "name": "athena-",
@@ -632,7 +632,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:54.418Z"
+      "fetchedAt": "2026-12-08T02:00:04.525Z"
     },
     "akoflow": {
       "contributors": [
@@ -677,6 +677,19 @@
           "date": "2026-12-07T05:53:00Z"
         },
         {
+          "id": "29420209302",
+          "project": "akoflow",
+          "repoUrl": "https://github.com/UFFeScience/akoflow",
+          "actor": "ovvesley",
+          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
+          "profileUrl": "https://github.com/ovvesley",
+          "action": "updated the project",
+          "title": "",
+          "url": "https://github.com/UFFeScience/akoflow",
+          "category": "Development",
+          "date": "2026-12-07T05:46:40Z"
+        },
+        {
           "id": "22502434203",
           "project": "akoflow",
           "repoUrl": "https://github.com/UFFeScience/akoflow",
@@ -701,6 +714,19 @@
           "url": "https://github.com/UFFeScience/akoflow",
           "category": "Development",
           "date": "2026-12-07T05:19:05Z"
+        },
+        {
+          "id": "29422733064",
+          "project": "akoflow",
+          "repoUrl": "https://github.com/UFFeScience/akoflow",
+          "actor": "ovvesley",
+          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
+          "profileUrl": "https://github.com/ovvesley",
+          "action": "updated the project",
+          "title": "",
+          "url": "https://github.com/UFFeScience/akoflow",
+          "category": "Development",
+          "date": "2026-12-07T05:15:50Z"
         },
         {
           "id": "29393703156",
@@ -909,6 +935,19 @@
           "url": "https://github.com/UFFeScience/akoflow/releases/tag/v1.0.41",
           "category": "New release",
           "date": "2026-12-06T02:05:23Z"
+        },
+        {
+          "id": "29455800124",
+          "project": "akoflow",
+          "repoUrl": "https://github.com/UFFeScience/akoflow",
+          "actor": "ovvesley",
+          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
+          "profileUrl": "https://github.com/ovvesley",
+          "action": "updated the project",
+          "title": "",
+          "url": "https://github.com/UFFeScience/akoflow",
+          "category": "Development",
+          "date": "2026-12-06T01:59:30Z"
         },
         {
           "id": "22412382351",
@@ -1923,50 +1962,11 @@
           "url": "https://github.com/UFFeScience/akoflow/issues/341#issuecomment-7105597336",
           "category": "Discussion",
           "date": "2026-11-23T15:27:30Z"
-        },
-        {
-          "id": "21032435420",
-          "project": "akoflow",
-          "repoUrl": "https://github.com/UFFeScience/akoflow",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "joined a discussion",
-          "title": "Apply default reference execution automatically and remove the Hub import picker",
-          "url": "https://github.com/UFFeScience/akoflow/issues/347#issuecomment-7105596474",
-          "category": "Discussion",
-          "date": "2026-11-23T15:27:28Z"
-        },
-        {
-          "id": "21032433856",
-          "project": "akoflow",
-          "repoUrl": "https://github.com/UFFeScience/akoflow",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "joined a discussion",
-          "title": "Unify Hub publishing for imported workflows and publish complete execution results",
-          "url": "https://github.com/UFFeScience/akoflow/issues/340#issuecomment-7105596258",
-          "category": "Discussion",
-          "date": "2026-11-23T15:27:27Z"
-        },
-        {
-          "id": "21032433766",
-          "project": "akoflow",
-          "repoUrl": "https://github.com/UFFeScience/akoflow",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "joined a discussion",
-          "title": "Publish execution contributions to an existing workflow version in AkôFlow Hub",
-          "url": "https://github.com/UFFeScience/akoflow/issues/308#issuecomment-7105596102",
-          "category": "Discussion",
-          "date": "2026-11-23T15:27:27Z"
         }
       ],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:53.270Z"
+      "fetchedAt": "2026-12-08T02:00:04.162Z"
     },
     "akoflow-examples": {
       "contributors": [
@@ -1977,6 +1977,19 @@
         }
       ],
       "updates": [
+        {
+          "id": "29453970125",
+          "project": "akoflow-examples",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-examples",
+          "actor": "ovvesley",
+          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
+          "profileUrl": "https://github.com/ovvesley",
+          "action": "updated the project",
+          "title": "",
+          "url": "https://github.com/UFFeScience/akoflow-examples",
+          "category": "Development",
+          "date": "2026-12-07T14:57:20Z"
+        },
         {
           "id": "29028060406",
           "project": "akoflow-examples",
@@ -3263,24 +3276,11 @@
           "url": "https://github.com/UFFeScience/akoflow-examples",
           "category": "Development",
           "date": "2026-11-22T23:45:53Z"
-        },
-        {
-          "id": "27978414338",
-          "project": "akoflow-examples",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-examples",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "updated the project",
-          "title": "",
-          "url": "https://github.com/UFFeScience/akoflow-examples",
-          "category": "Development",
-          "date": "2026-11-22T23:06:26Z"
         }
       ],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:50.842Z"
+      "fetchedAt": "2026-12-08T02:00:00.484Z"
     },
     "akoflow-desktop": {
       "contributors": [
@@ -3311,7 +3311,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:54.641Z"
+      "fetchedAt": "2026-12-08T02:00:04.812Z"
     },
     "sscad-2026": {
       "contributors": [
@@ -3324,14 +3324,14 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:54.214Z"
+      "fetchedAt": "2026-12-08T02:00:04.550Z"
     },
     "flexe_plus": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:54.708Z"
+      "fetchedAt": "2026-12-08T02:00:04.824Z"
     },
     "FedObserve": {
       "contributors": [
@@ -3344,7 +3344,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:55.371Z"
+      "fetchedAt": "2026-12-08T02:00:05.116Z"
     },
     "anchor": {
       "contributors": [
@@ -3384,7 +3384,7 @@
       ],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:51.718Z"
+      "fetchedAt": "2026-12-08T02:00:02.076Z"
     },
     "phylotreeminer": {
       "contributors": [
@@ -3463,14 +3463,14 @@
       ],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:52.802Z"
+      "fetchedAt": "2026-12-08T02:00:02.627Z"
     },
     "jidm-analysis": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:55.042Z"
+      "fetchedAt": "2026-12-08T02:00:05.173Z"
     },
     "triptych": {
       "contributors": [
@@ -3483,7 +3483,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:55.414Z"
+      "fetchedAt": "2026-12-08T02:00:05.422Z"
     },
     "UTK-PROV": {
       "contributors": [
@@ -3496,7 +3496,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:55.827Z"
+      "fetchedAt": "2026-12-08T02:00:05.522Z"
     },
     "denethor": {
       "contributors": [
@@ -3541,14 +3541,14 @@
       ],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:53.297Z"
+      "fetchedAt": "2026-12-08T02:00:03.201Z"
     },
     "llm-clinical-analysis": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:55.786Z"
+      "fetchedAt": "2026-12-08T02:00:05.677Z"
     },
     "MemoirGRASP": {
       "contributors": [
@@ -3561,7 +3561,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:56.317Z"
+      "fetchedAt": "2026-12-08T02:00:05.948Z"
     },
     ".github": {
       "contributors": [
@@ -3574,7 +3574,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:56.173Z"
+      "fetchedAt": "2026-12-08T02:00:06.253Z"
     },
     "akoflow-example-wf-etl-clothing": {
       "contributors": [
@@ -3587,7 +3587,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:56.522Z"
+      "fetchedAt": "2026-12-08T02:00:06.307Z"
     },
     "akoflow-driver-dataverse-uploader": {
       "contributors": [
@@ -3600,7 +3600,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:56.918Z"
+      "fetchedAt": "2026-12-08T02:00:06.609Z"
     },
     "protector": {
       "contributors": [
@@ -3613,7 +3613,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:57.023Z"
+      "fetchedAt": "2026-12-08T02:00:06.723Z"
     },
     "akoflow-driver-gcs-uploader": {
       "contributors": [
@@ -3626,7 +3626,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:57.312Z"
+      "fetchedAt": "2026-12-08T02:00:06.955Z"
     },
     "akoflow-driver-s3-uploader": {
       "contributors": [
@@ -3639,7 +3639,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:57.468Z"
+      "fetchedAt": "2026-12-08T02:00:07.025Z"
     },
     "-PROVGov-SoS": {
       "contributors": [],
@@ -3692,7 +3692,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:57.850Z"
+      "fetchedAt": "2026-12-08T02:00:07.373Z"
     },
     "SciCumulus": {
       "contributors": [
@@ -3705,7 +3705,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:57.801Z"
+      "fetchedAt": "2026-12-08T02:00:07.257Z"
     },
     "akorunner": {
       "contributors": [
@@ -3744,7 +3744,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:58.584Z"
+      "fetchedAt": "2026-12-08T02:00:07.639Z"
     },
     "cyclops": {
       "contributors": [
@@ -3767,7 +3767,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:58.479Z"
+      "fetchedAt": "2026-12-08T02:00:07.806Z"
     },
     "arani": {
       "contributors": [
@@ -3780,7 +3780,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:58.887Z"
+      "fetchedAt": "2026-12-08T02:00:07.970Z"
     },
     "CrimeDashboard": {
       "contributors": [
@@ -3811,7 +3811,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:59.224Z"
+      "fetchedAt": "2026-12-08T02:00:08.510Z"
     },
     "dlprov": {
       "contributors": [
@@ -3824,7 +3824,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:59.513Z"
+      "fetchedAt": "2026-12-08T02:00:08.387Z"
     },
     "Flower-PROV": {
       "contributors": [
@@ -3842,7 +3842,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:59.729Z"
+      "fetchedAt": "2026-12-08T02:00:08.758Z"
     },
     "marin": {
       "contributors": [
@@ -3855,7 +3855,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:59.913Z"
+      "fetchedAt": "2026-12-08T02:00:00.444Z"
     },
     "lsst-uff": {
       "contributors": [
@@ -3880,21 +3880,21 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:00.203Z"
+      "fetchedAt": "2026-12-08T02:00:08.850Z"
     },
     "okinawa": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:00.250Z"
+      "fetchedAt": "2026-12-08T02:00:09.132Z"
     },
     "GRASPCC-LB": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:00.486Z"
+      "fetchedAt": "2026-12-08T02:00:09.122Z"
     },
     "MAESTRO": {
       "contributors": [
@@ -3907,7 +3907,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:00.941Z"
+      "fetchedAt": "2026-12-08T02:00:09.417Z"
     },
     "REPLACE": {
       "contributors": [
@@ -3925,7 +3925,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:01.070Z"
+      "fetchedAt": "2026-12-08T02:00:09.460Z"
     },
     "NMFSt.P": {
       "contributors": [
@@ -3943,7 +3943,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:01.452Z"
+      "fetchedAt": "2026-12-08T02:00:09.750Z"
     },
     "SAMbA": {
       "contributors": [
@@ -3966,7 +3966,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:01.672Z"
+      "fetchedAt": "2026-12-08T02:00:09.772Z"
     },
     "SambA-SciPhy": {
       "contributors": [
@@ -3984,7 +3984,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:01.883Z"
+      "fetchedAt": "2026-12-08T02:00:10.169Z"
     },
     "ALTES": {
       "contributors": [
@@ -4002,7 +4002,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:02.343Z"
+      "fetchedAt": "2026-12-08T02:00:10.083Z"
     },
     "instructor": {
       "contributors": [
@@ -4028,7 +4028,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:02.235Z"
+      "fetchedAt": "2026-12-08T02:00:10.440Z"
     },
     "TiME": {
       "contributors": [
@@ -4041,7 +4041,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:02.570Z"
+      "fetchedAt": "2026-12-08T02:00:10.475Z"
     },
     "CrimeRoutes": {
       "contributors": [],
@@ -4055,7 +4055,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:02.867Z"
+      "fetchedAt": "2026-12-08T02:00:10.756Z"
     },
     "DfAnalyzer": {
       "contributors": [
@@ -4073,7 +4073,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:02.869Z"
+      "fetchedAt": "2026-12-08T02:00:10.773Z"
     },
     "Hurricane": {
       "contributors": [
@@ -4086,7 +4086,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:03.280Z"
+      "fetchedAt": "2026-12-08T02:00:11.041Z"
     },
     "Polyflow": {
       "contributors": [
@@ -4099,7 +4099,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:03.280Z"
+      "fetchedAt": "2026-12-08T02:00:11.140Z"
     },
     "bioprov": {
       "contributors": [
@@ -4117,14 +4117,14 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:04.033Z"
+      "fetchedAt": "2026-12-08T02:00:11.326Z"
     },
     "newscollab": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:03.600Z"
+      "fetchedAt": "2026-12-08T02:00:11.444Z"
     },
     "ReASSIgN": {
       "contributors": [
@@ -4137,7 +4137,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:03.963Z"
+      "fetchedAt": "2026-12-08T02:00:11.645Z"
     },
     "orbiter": {
       "contributors": [
@@ -4150,14 +4150,14 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:04.494Z"
+      "fetchedAt": "2026-12-08T02:00:11.869Z"
     },
     "dimply": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:04.792Z"
+      "fetchedAt": "2026-12-08T02:00:12.163Z"
     },
     "diversity_browsing": {
       "contributors": [
@@ -4170,7 +4170,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:04.612Z"
+      "fetchedAt": "2026-12-08T02:00:12.113Z"
     },
     "uff_snap": {
       "contributors": [],
@@ -4184,7 +4184,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:04.895Z"
+      "fetchedAt": "2026-12-08T02:00:12.429Z"
     },
     "OntoExpLine": {
       "contributors": [
@@ -4197,7 +4197,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:05.503Z"
+      "fetchedAt": "2026-12-08T02:00:12.518Z"
     },
     "LetItRain": {
       "contributors": [
@@ -4223,7 +4223,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:05.239Z"
+      "fetchedAt": "2026-12-08T02:00:12.801Z"
     },
     "POStURE": {
       "contributors": [
@@ -4241,7 +4241,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:05.634Z"
+      "fetchedAt": "2026-12-08T02:00:12.825Z"
     },
     "Phenomanager": {
       "contributors": [
@@ -4254,7 +4254,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:05.903Z"
+      "fetchedAt": "2026-12-08T02:00:13.113Z"
     },
     "OFIP": {
       "contributors": [],
@@ -4274,7 +4274,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:06.460Z"
+      "fetchedAt": "2026-12-08T02:00:13.359Z"
     },
     "Wf-GPU": {
       "contributors": [
@@ -4292,14 +4292,14 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:06.074Z"
+      "fetchedAt": "2026-12-08T02:00:13.197Z"
     },
     "LDA-DB": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:06.381Z"
+      "fetchedAt": "2026-12-08T02:00:13.490Z"
     },
     "Myria": {
       "contributors": [
@@ -4312,14 +4312,14 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:06.709Z"
+      "fetchedAt": "2026-12-08T02:00:13.666Z"
     },
     "SciManager": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:07.021Z"
+      "fetchedAt": "2026-12-08T02:00:14.110Z"
     },
     "PRELUDE": {
       "contributors": [
@@ -4332,7 +4332,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:07.073Z"
+      "fetchedAt": "2026-12-08T02:00:14.021Z"
     },
     "Df-ASet": {
       "contributors": [
@@ -4345,7 +4345,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:07.459Z"
+      "fetchedAt": "2026-12-08T02:00:14.319Z"
     },
     "Tennis-Analytics": {
       "contributors": [
@@ -4358,7 +4358,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:07.386Z"
+      "fetchedAt": "2026-12-08T02:00:14.454Z"
     },
     "C-ParGRES": {
       "contributors": [
@@ -4371,14 +4371,14 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:07.742Z"
+      "fetchedAt": "2026-12-08T02:00:14.650Z"
     },
     "OPTIC": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:07.983Z"
+      "fetchedAt": "2026-12-08T02:00:14.959Z"
     },
     "CRiMINaL": {
       "contributors": [
@@ -4396,14 +4396,14 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:08.270Z"
+      "fetchedAt": "2026-12-08T02:00:14.802Z"
     },
     "FTT": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:08.597Z"
+      "fetchedAt": "2026-12-08T02:00:15.228Z"
     },
     "Cognitive-Game-Analytics": {
       "contributors": [
@@ -4416,21 +4416,21 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:08.427Z"
+      "fetchedAt": "2026-12-08T02:00:15.219Z"
     },
     "FFT": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:08.740Z"
+      "fetchedAt": "2026-12-08T02:00:15.429Z"
     },
     "CognitiveTraining": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:08.960Z"
+      "fetchedAt": "2026-12-08T02:00:15.563Z"
     },
     "Systematic-Mapping-of-Software-Requirements-Negotiation-Techniques": {
       "contributors": [
@@ -4443,7 +4443,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:09.360Z"
+      "fetchedAt": "2026-12-08T02:00:15.896Z"
     },
     "PredFail": {
       "contributors": [
@@ -4456,14 +4456,14 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:09.225Z"
+      "fetchedAt": "2026-12-08T02:00:15.743Z"
     },
     "Tupi": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:09.682Z"
+      "fetchedAt": "2026-12-08T02:00:16.164Z"
     },
     "SciAgile": {
       "contributors": [
@@ -4481,7 +4481,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:09.909Z"
+      "fetchedAt": "2026-12-08T02:00:16.151Z"
     },
     "Spielzyklus": {
       "contributors": [
@@ -4494,7 +4494,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:10.017Z"
+      "fetchedAt": "2026-12-08T02:00:16.493Z"
     },
     "ParGRES": {
       "contributors": [
@@ -4507,7 +4507,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:01:10.227Z"
+      "fetchedAt": "2026-12-08T02:00:16.504Z"
     },
     "gawa": {
       "contributors": [
@@ -4596,7 +4596,7 @@
       ],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:53.985Z"
+      "fetchedAt": "2026-12-08T02:00:04.112Z"
     },
     "akoflow-community-explorer": {
       "contributors": [
@@ -4607,6 +4607,266 @@
         }
       ],
       "updates": [
+        {
+          "id": "22585125932",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "ovvesley",
+          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
+          "profileUrl": "https://github.com/ovvesley",
+          "action": "joined a discussion",
+          "title": "SIBGRAPI 2003 | Ambiguidade do preenchimento em 512 pares de imagens",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/781#issuecomment-7493230111",
+          "category": "Discussion",
+          "date": "2026-12-07T19:11:13Z"
+        },
+        {
+          "id": "22585122523",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "ovvesley",
+          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
+          "profileUrl": "https://github.com/ovvesley",
+          "action": "joined a discussion",
+          "title": "[Candidate]: N-Queens exact search with 128 subtrees and load-balance profiling",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/86#issuecomment-7493229472",
+          "category": "Discussion",
+          "date": "2026-12-07T19:11:12Z"
+        },
+        {
+          "id": "22582792823",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "ovvesley",
+          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
+          "profileUrl": "https://github.com/ovvesley",
+          "action": "joined a discussion",
+          "title": "SIBGRAPI 2003 | Ambiguidade do preenchimento em 512 pares de imagens",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/781#issuecomment-7492590112",
+          "category": "Discussion",
+          "date": "2026-12-07T18:47:51Z"
+        },
+        {
+          "id": "22582732217",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "ovvesley",
+          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
+          "profileUrl": "https://github.com/ovvesley",
+          "action": "joined a discussion",
+          "title": "[Candidate]: NAS EP Class A Gaussian kernel with 64 independent activities",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/85#issuecomment-7492571057",
+          "category": "Discussion",
+          "date": "2026-12-07T18:47:17Z"
+        },
+        {
+          "id": "22582557414",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "ovvesley",
+          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
+          "profileUrl": "https://github.com/ovvesley",
+          "action": "joined a discussion",
+          "title": "[Candidate]: NAS EP Class A Gaussian kernel with 64 independent activities",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/85#issuecomment-7492514997",
+          "category": "Discussion",
+          "date": "2026-12-07T18:45:40Z"
+        },
+        {
+          "id": "22577997354",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "ovvesley",
+          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
+          "profileUrl": "https://github.com/ovvesley",
+          "action": "joined a discussion",
+          "title": "[Candidate]: NAS EP Class A Gaussian kernel with 64 independent activities",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/85#issuecomment-7491383207",
+          "category": "Discussion",
+          "date": "2026-12-07T18:04:58Z"
+        },
+        {
+          "id": "22577934597",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "ovvesley",
+          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
+          "profileUrl": "https://github.com/ovvesley",
+          "action": "joined a discussion",
+          "title": "[Candidate]: Atari 100k SPR Table 1 normalization and aggregation audit",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/70#issuecomment-7491368689",
+          "category": "Discussion",
+          "date": "2026-12-07T18:04:25Z"
+        },
+        {
+          "id": "22576539437",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "ovvesley",
+          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
+          "profileUrl": "https://github.com/ovvesley",
+          "action": "joined a discussion",
+          "title": "[Candidate]: Atari 100k SPR Table 1 normalization and aggregation audit",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/70#issuecomment-7491042023",
+          "category": "Discussion",
+          "date": "2026-12-07T17:52:12Z"
+        },
+        {
+          "id": "22576269024",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "ovvesley",
+          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
+          "profileUrl": "https://github.com/ovvesley",
+          "action": "joined a discussion",
+          "title": "[Candidate]: TSPLIB exact-tour audit across three edge-weight formats",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/75#issuecomment-7490976194",
+          "category": "Discussion",
+          "date": "2026-12-07T17:49:43Z"
+        },
+        {
+          "id": "22570578035",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "ovvesley",
+          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
+          "profileUrl": "https://github.com/ovvesley",
+          "action": "joined a discussion",
+          "title": "[Candidate]: Matbench Steels five-fold Automatminer prediction audit",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/64#issuecomment-7489646531",
+          "category": "Discussion",
+          "date": "2026-12-07T17:02:03Z"
+        },
+        {
+          "id": "29465786444",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "ovvesley",
+          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
+          "profileUrl": "https://github.com/ovvesley",
+          "action": "updated the project",
+          "title": "",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "category": "Development",
+          "date": "2026-12-07T17:00:03Z"
+        },
+        {
+          "id": "22570212024",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "ovvesley",
+          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
+          "profileUrl": "https://github.com/ovvesley",
+          "action": "joined a discussion",
+          "title": "[Candidate]: TNTP Sioux Falls and Anaheim traffic equilibrium replay",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/79#issuecomment-7489564261",
+          "category": "Discussion",
+          "date": "2026-12-07T16:59:11Z"
+        },
+        {
+          "id": "29450383660",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "ovvesley",
+          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
+          "profileUrl": "https://github.com/ovvesley",
+          "action": "updated the project",
+          "title": "",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "category": "Development",
+          "date": "2026-12-07T15:19:56Z"
+        },
+        {
+          "id": "22555832687",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "ovvesley",
+          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
+          "profileUrl": "https://github.com/ovvesley",
+          "action": "joined a discussion",
+          "title": "[Candidate]: TSPLIB exact-tour audit across three edge-weight formats",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/75#issuecomment-7486003127",
+          "category": "Discussion",
+          "date": "2026-12-07T14:57:40Z"
+        },
+        {
+          "id": "22555832076",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "ovvesley",
+          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
+          "profileUrl": "https://github.com/ovvesley",
+          "action": "joined a discussion",
+          "title": "[Candidate]: Frogwatch occupancy correction for imperfect detection",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/62#issuecomment-7486002631",
+          "category": "Discussion",
+          "date": "2026-12-07T14:57:39Z"
+        },
+        {
+          "id": "22547886774",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "ovvesley",
+          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
+          "profileUrl": "https://github.com/ovvesley",
+          "action": "joined a discussion",
+          "title": "[Candidate]: Frogwatch occupancy correction for imperfect detection",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/62#issuecomment-7483824043",
+          "category": "Discussion",
+          "date": "2026-12-07T13:39:41Z"
+        },
+        {
+          "id": "22547844221",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "ovvesley",
+          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
+          "profileUrl": "https://github.com/ovvesley",
+          "action": "joined a discussion",
+          "title": "[Candidate]: N-Queens exact search with 128 subtrees and load-balance profiling",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/86#issuecomment-7483813397",
+          "category": "Discussion",
+          "date": "2026-12-07T13:39:16Z"
+        },
+        {
+          "id": "22545439050",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "ovvesley",
+          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
+          "profileUrl": "https://github.com/ovvesley",
+          "action": "joined a discussion",
+          "title": "[Candidate]: N-Queens exact search with 128 subtrees and load-balance profiling",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/86#issuecomment-7483194959",
+          "category": "Discussion",
+          "date": "2026-12-07T13:15:35Z"
+        },
+        {
+          "id": "22545364045",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "ovvesley",
+          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
+          "profileUrl": "https://github.com/ovvesley",
+          "action": "updated a task",
+          "title": "[Candidate]: SpaceNet APLS routing metric fixture and connectivity audit",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/66",
+          "category": "Tasks",
+          "date": "2026-12-07T13:14:47Z"
+        },
+        {
+          "id": "22545350617",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "ovvesley",
+          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
+          "profileUrl": "https://github.com/ovvesley",
+          "action": "joined a discussion",
+          "title": "[Candidate]: SpaceNet APLS routing metric fixture and connectivity audit",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/66#issuecomment-7483171706",
+          "category": "Discussion",
+          "date": "2026-12-07T13:14:40Z"
+        },
         {
           "id": "22539699221",
           "project": "akoflow-community-explorer",
@@ -5646,271 +5906,11 @@
           "url": "https://github.com/UFFeScience/akoflow-community-explorer",
           "category": "Development",
           "date": "2026-11-28T08:47:12Z"
-        },
-        {
-          "id": "28738652683",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "updated the project",
-          "title": "",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "category": "Development",
-          "date": "2026-11-28T07:48:21Z"
-        },
-        {
-          "id": "28594186002",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "updated the project",
-          "title": "",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "category": "Development",
-          "date": "2026-11-28T07:43:57Z"
-        },
-        {
-          "id": "28694297137",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "updated the project",
-          "title": "",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "category": "Development",
-          "date": "2026-11-28T06:39:38Z"
-        },
-        {
-          "id": "28715788655",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "updated the project",
-          "title": "",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "category": "Development",
-          "date": "2026-11-28T06:20:37Z"
-        },
-        {
-          "id": "28743366158",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "updated the project",
-          "title": "",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "category": "Development",
-          "date": "2026-11-28T06:17:16Z"
-        },
-        {
-          "id": "28743029177",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "updated the project",
-          "title": "",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "category": "Development",
-          "date": "2026-11-28T06:12:09Z"
-        },
-        {
-          "id": "28587009463",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "updated the project",
-          "title": "",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "category": "Development",
-          "date": "2026-11-28T06:09:27Z"
-        },
-        {
-          "id": "28691834820",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "updated the project",
-          "title": "",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "category": "Development",
-          "date": "2026-11-28T06:05:43Z"
-        },
-        {
-          "id": "28732422940",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "updated the project",
-          "title": "",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "category": "Development",
-          "date": "2026-11-28T06:04:42Z"
-        },
-        {
-          "id": "28741865387",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "updated the project",
-          "title": "",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "category": "Development",
-          "date": "2026-11-28T05:54:52Z"
-        },
-        {
-          "id": "28712002159",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "updated the project",
-          "title": "",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "category": "Development",
-          "date": "2026-11-28T05:26:03Z"
-        },
-        {
-          "id": "28572025566",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "updated the project",
-          "title": "",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "category": "Development",
-          "date": "2026-11-28T03:55:13Z"
-        },
-        {
-          "id": "28708246413",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "updated the project",
-          "title": "",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "category": "Development",
-          "date": "2026-11-28T03:25:24Z"
-        },
-        {
-          "id": "28712978722",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "updated the project",
-          "title": "",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "category": "Development",
-          "date": "2026-11-28T02:42:26Z"
-        },
-        {
-          "id": "28720093493",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "updated the project",
-          "title": "",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "category": "Development",
-          "date": "2026-11-28T02:41:07Z"
-        },
-        {
-          "id": "28567074347",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "updated the project",
-          "title": "",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "category": "Development",
-          "date": "2026-11-28T02:40:20Z"
-        },
-        {
-          "id": "28717352049",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "updated the project",
-          "title": "",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "category": "Development",
-          "date": "2026-11-28T01:55:21Z"
-        },
-        {
-          "id": "28513222474",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "updated the project",
-          "title": "",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "category": "Development",
-          "date": "2026-11-28T01:42:33Z"
-        },
-        {
-          "id": "20998818492",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "updated a task",
-          "title": "[Candidate]: Luria–Delbrück bacterial fluctuation-test audit",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/55",
-          "category": "Tasks",
-          "date": "2026-11-23T11:12:38Z"
-        },
-        {
-          "id": "20998818269",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "updated a task",
-          "title": "[Candidate]: Luria–Delbrück bacterial fluctuation-test audit",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/55",
-          "category": "Tasks",
-          "date": "2026-11-23T11:12:38Z"
         }
       ],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:51.205Z"
+      "fetchedAt": "2026-12-08T02:00:01.668Z"
     },
     "PROVGov-SoS": {
       "contributors": [
@@ -5937,8 +5937,8 @@
       ],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-07T13:00:53.715Z"
+      "fetchedAt": "2026-12-08T02:00:03.568Z"
     }
   },
-  "fetchedAt": "2026-12-07T13:01:10.227Z"
+  "fetchedAt": "2026-12-08T02:00:16.504Z"
 }

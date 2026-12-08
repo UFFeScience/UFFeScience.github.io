@@ -2,6 +2,40 @@
   "version": 1,
   "posts": [
     {
+      "id": "7535885243119988738",
+      "originalPostId": "7535885243119988738",
+      "slug": "prof-emidio-capriotti-university-of-bologna-visits-uffescience-research-gro-7535885243119988738",
+      "title": "Prof. Emidio Capriotti (University of Bologna) Visits UFFeScience Research Group 🧬",
+      "text": "Prof. Emidio Capriotti (University of Bologna) Visits UFFeScience Research Group 🧬\n\nLast Friday, December 4, we had the pleasure of hosting Prof. Emidio Capriotti (University of Bologna - BioFolD Group) for a talk, open to the bioinformatics community at Universidade Federal Fluminense.\n\nProf. Capriotti took us through the landscape of human genetic variation data, where computational methods play a central role. We also met with Prof. Capriotti to present AkôFlow, our open-source engine for containerized scientific workflows across the computing continuum. Wesley Ferreira demonstrated AkôFlow Desktop running a workflow end to end, with planning, execution, provenance and audit all in one place. The discussion soon turned to bioinformatics pipelines and how parallel, reproducible workflows can support variant analysis at scale.\n\nMany thanks to Prof. Capriotti for the visit, and to Prof. Bruno Francesco Rodrigues de Oliveira (Instituto Biomédico/UFF) for joining us. We look forward to exploring joint work on bioinformatics workflows!\n\n🔗 AkôFlow: akoflow.com | https://lnkd.in/eqdx_3iK\n\n#Bioinformatics #ScientificWorkflows #eScience #OpenSource #ComputingContinuum #UFF",
+      "date": "2026-12-08T01:57:31.937Z",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535885241710768128",
+      "tag": "Publicação",
+      "author": {
+        "name": "UFFeScience Research Group",
+        "url": "https://www.linkedin.com/company/uffescience-research-group/posts",
+        "remoteAvatar": "https://media.licdn.com/dms/image/v2/D4D0BAQGqr9uPTv6wNQ/company-logo_400_400/B4DZk2t6GFJAAY-/0/1757559628542?e=1798070400&v=beta&t=oADDJSKh1SEPCU39DGDJceICnCyyzK54T8kzrZy423s",
+        "avatar": "/media/e42f886c1805e6a8db4e91ef9944.jpg"
+      },
+      "originalAuthor": null,
+      "sourceIds": [
+        "group"
+      ],
+      "remoteImages": [
+        "https://media.licdn.com/dms/image/v2/D4D22AQE07mMZnfZgSg/feedshare-image-high-res/B4DaJTXsY0KoAU-/0/1796695050194?e=1798070400&v=beta&t=Gh1zBQfCRka_clX1ZIgsqG4A6RVisbkLoeTzhzrSnOM",
+        "https://media.licdn.com/dms/image/v2/D4D22AQGoYQOt6baxUA/feedshare-image-high-res/B4DaJTXsZoJkAU-/0/1796695050267?e=1798070400&v=beta&t=f3W12O8BRj39yHG6VHWeYerJfK-LwO9tdWwDYmgUsmQ"
+      ],
+      "images": [
+        "/media/1645abb2bc8585095e0a776a0952.jpg",
+        "/media/cbeb051f0294e8c43a2ef0643f6e.jpg"
+      ],
+      "cover": "/media/1645abb2bc8585095e0a776a0952.jpg",
+      "engagement": {
+        "likes": 3,
+        "comments": 0,
+        "shares": 1
+      }
+    },
+    {
       "id": "7534269338091155456",
       "originalPostId": "7534269338091155456",
       "slug": "uffescience-research-group-was-at-ucc-2026-in-florianopolis-7534269338091155456",
@@ -30,7 +64,7 @@
       ],
       "cover": "/media/d5e17c7ce8743d59f446d7e7688a.jpg",
       "engagement": {
-        "likes": 24,
+        "likes": 25,
         "comments": 1,
         "shares": 5
       }
@@ -4759,14 +4793,14 @@
       "id": "group",
       "name": "UFFeScience Research Group",
       "url": "https://www.linkedin.com/company/uffescience-research-group",
-      "runId": "ilpAhN5dJFBcM8Wsc",
-      "datasetId": "T43TYt6gFDI9X4Jfs",
-      "collectedAt": "2026-12-07T13:01:19.422Z",
+      "runId": "3Lsg9qZemLRGrZ8u6",
+      "datasetId": "MIYIY8clLB7ifeeBA",
+      "collectedAt": "2026-12-08T02:00:25.052Z",
       "status": "success",
       "received": 7,
       "limitReached": false
     }
   ],
-  "lastCheckedAt": "2026-12-07T13:01:19.804Z",
-  "lastCollectedAt": "2026-12-07T13:01:19.422Z"
+  "lastCheckedAt": "2026-12-08T02:00:26.181Z",
+  "lastCollectedAt": "2026-12-08T02:00:25.052Z"
 }
