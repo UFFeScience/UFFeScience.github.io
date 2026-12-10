@@ -2,6 +2,54 @@
   "version": 1,
   "posts": [
     {
+      "id": "7536914854327214080",
+      "originalPostId": "7536914854327214080",
+      "slug": "undergraduate-thesis-defense-season-at-uffescience-research-group-7536914854327214080",
+      "title": "🎓 Undergraduate thesis defense season at UFFeScience Research Group!",
+      "text": "🎓 Undergraduate thesis defense season at UFFeScience Research Group!\n\nBetween November and December, nine students from our group defended their undergraduate theses at the Instituto de Computação UFF, under the supervision of Prof. Daniel de Oliveira. Topics range from LLMs and AI agents to workflow scheduling, data provenance, databases, and data architectures for astronomy. The works were written and defended in Portuguese, the titles below are English translations.\n\nCongratulations to our new graduates, and many thanks to the committee members for their contributions! 👏\n\n📌 Camila Ferrari\nCan We Trust LLMs in Clinical Recommendation? A Preliminary Assessment of Bias and Reliability\nCommittee: Aline Paes (IC/UFF) and Liliane Kunstmann (UFRRJ)\nAdvisor: Daniel de Oliveira (IC/UFF)\n\n📌 Guilherme Pacheco Mendonça\nA GRASP Heuristic for the Emergency Route Allocation Problem: A Case Study in Niterói-RJ\nCommittee: Yuri Frota (IC/UFF) and Liliane Kunstmann (UFRRJ)\nAdvisor: Daniel de Oliveira (IC/UFF)\n\n📌 Rodrigo Teixeira \nData Provenance Analysis in Business Intelligence Tools: A Case Study in the Avatar+ Project\nCommittee: Marcos Lage (IC/UFF) and Lyncoln Sousa (IC/UFF)\nAdvisor: Daniel de Oliveira (IC/UFF)\n\n📌 Rodrigo Balonecker Arakaki\nReconstructing Scientific Software from Papers with AI Agents: An Experimental Study of Aether\nCommittee: Rodrigo Salvador Monteiro (IC/UFF) and Annie Amorim (IC/UFF)\nAdvisor: Daniel de Oliveira (IC/UFF)\n\n📌 Mathews Vaz Reis\nDevelopment of a REST API for Configuring and Executing Metadata-Driven ETL Processes\nCommittee: Marcos Bedo (IC/UFF) and Douglas Brum (IC/UFF)\nAdvisor: Daniel de Oliveira (IC/UFF)\n\n📌 Rafael Langsch\nLanguage Models for Index Recommendation in DBMSs\nCommittee: Vanessa Braganholo (IC/UFF) and Gustavo Alexandre (TCE)\nAdvisor: Daniel de Oliveira (IC/UFF)\n\n📌 Alonso Brêda Bassini\nEvaluating Graph Database Performance under Different Graph Modeling Strategies\nCommittee: Rodrigo Salvador Monteiro (IC/UFF) and Yuri Frota (IC/UFF)\nAdvisor: Daniel de Oliveira (IC/UFF) | Co-advisor: Isabel Rosseti (IC/UFF)\n\n📌 Miguel B. Jehle \nVirtual Machines and Serverless Functions: A Heuristic Approach Validated by an Exact Model for Scheduling Scientific Workflows in the Cloud\nCommittee: Sávio Soares Dias (UNIFEI) and Yuri Frota (IC/UFF)\nAdvisor: Isabel Rosseti (IC/UFF) | Co-advisor: Daniel de Oliveira (IC/UFF)\n\n📌 Juliana Moura \nLegacy Survey of Space and Time Data: A Case Study and a Data Lakehouse Architecture Proposal Based on Open-Source Tools\nCommittee: Marcos Lage (IC/UFF) and Wesley Ferreira (IC/UFF)\nAdvisor: Daniel de Oliveira (IC/UFF)\n\nWe wish you all the best in your next steps! 🚀\n\n#UFF #UFFeScience #ComputerScience #Databases #ArtificialIntelligence #Workflows #DataScience #UndergraduateResearch",
+      "date": "2026-12-10T22:08:50.378Z",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536914852922126336",
+      "tag": "Publicação",
+      "author": {
+        "name": "UFFeScience Research Group",
+        "url": "https://www.linkedin.com/company/uffescience-research-group/posts",
+        "remoteAvatar": "https://media.licdn.com/dms/image/v2/D4D0BAQGqr9uPTv6wNQ/company-logo_400_400/B4DZk2t6GFJAAY-/0/1757559628542?e=1798675200&v=beta&t=57bz8MjjO_goE66KKa9t0tqbEk_GeIb70KokeHsh1RI",
+        "avatar": "/media/e42f886c1805e6a8db4e91ef9944.jpg"
+      },
+      "originalAuthor": null,
+      "sourceIds": [
+        "group"
+      ],
+      "remoteImages": [
+        "https://media.licdn.com/dms/image/v2/D4D22AQHrlB7pP-GjQA/feedshare-image-high-res/B4DaJiAHnTHIAY-/0/1796940528502?e=1798675200&v=beta&t=2LxdlxgIVKEGvubGMkJYmzNnNlfMFl2F2cvdIlPZOeE",
+        "https://media.licdn.com/dms/image/v2/D4D22AQHnmllYAoOK9Q/feedshare-image-high-res/B4DaJiAHgtI4AU-/0/1796940527913?e=1798675200&v=beta&t=crzm854PyKTc-lbAd30FDOQH2zuSYikuCbIAA8r7qhc",
+        "https://media.licdn.com/dms/image/v2/D4D22AQEF1sh3X_skqw/feedshare-image-high-res/B4DaJiAHm1HIAY-/0/1796940528310?e=1798675200&v=beta&t=s_sntMHu_T8tE0n3R-wfJslm43DEXN0C8Bohh_EKj2I",
+        "https://media.licdn.com/dms/image/v2/D4D22AQHu0lmQvukhKQ/feedshare-image-high-res/B4DaJiAHonGsAU-/0/1796940528424?e=1798675200&v=beta&t=bEjtmkzH4Yj293y0XIU7PetSRpDnahckXImlwlw-OX4",
+        "https://media.licdn.com/dms/image/v2/D4D22AQEBSD4WG6gmHg/feedshare-image-high-res/B4DaJiAHm5GcAU-/0/1796940528289?e=1798675200&v=beta&t=peybnWn1aKBnL2XkSaUKbKG9GfHUYHUzEAhZdAxIXjU",
+        "https://media.licdn.com/dms/image/v2/D4D22AQEYFApkWRaRrg/feedshare-image-high-res/B4DaJiAHnZJ8AU-/0/1796940528561?e=1798675200&v=beta&t=IDLe5SykwLSK67K9bVBRjALMUOt_jMf4l4u5rHUWcqA",
+        "https://media.licdn.com/dms/image/v2/D4D22AQGYkH1qozjRGg/feedshare-image-high-res/B4DaJiAHm7H4AU-/0/1796940528307?e=1798675200&v=beta&t=xX8LBGciwdCPfcYPIb1exEqtSelMERcMdVT_cUo9KWg",
+        "https://media.licdn.com/dms/image/v2/D4D22AQHaDHvypkM7vw/feedshare-image-high-res/B4DaJiAHpFJYAY-/0/1796940528711?e=1798675200&v=beta&t=yQw1P3se1DwzOSssZOGiQ_xPzu1q1xmZYlxfZ5zE6Qc",
+        "https://media.licdn.com/dms/image/v2/D4D22AQGyR_ivwAgJCw/feedshare-image-high-res/B4DaJiAHlSIcAU-/0/1796940528211?e=1798675200&v=beta&t=MQNu1FkPhQSnustdo8MW_3EGC_XdPo8eS-GSyi_nIyo"
+      ],
+      "images": [
+        "/media/8a58636c360c614eeb3b97238dd1.jpg",
+        "/media/0b470e80f2c5ce3b459edc1e2c56.jpg",
+        "/media/b50905df70af3299272dfa1722e5.jpg",
+        "/media/2a83e140870f6033ca4489296bd7.jpg",
+        "/media/cc5c128b88b68c94ce3b1a67eeb8.jpg",
+        "/media/81e5414b3c7f76743c88f7c04a11.jpg",
+        "/media/0ed4082a5ea78d2b006d7c396d0e.jpg",
+        "/media/e44095a663db3243f5923583050a.jpg",
+        "/media/fda000201e3aef1ae4d0daf2508e.jpg"
+      ],
+      "cover": "/media/8a58636c360c614eeb3b97238dd1.jpg",
+      "engagement": {
+        "likes": 2,
+        "comments": 0,
+        "shares": 1
+      }
+    },
+    {
       "id": "7535885243119988738",
       "originalPostId": "7535885243119988738",
       "slug": "prof-emidio-capriotti-university-of-bologna-visits-uffescience-research-gro-7535885243119988738",
@@ -13,7 +61,7 @@
       "author": {
         "name": "UFFeScience Research Group",
         "url": "https://www.linkedin.com/company/uffescience-research-group/posts",
-        "remoteAvatar": "https://media.licdn.com/dms/image/v2/D4D0BAQGqr9uPTv6wNQ/company-logo_400_400/B4DZk2t6GFJAAY-/0/1757559628542?e=1798070400&v=beta&t=oADDJSKh1SEPCU39DGDJceICnCyyzK54T8kzrZy423s",
+        "remoteAvatar": "https://media.licdn.com/dms/image/v2/D4D0BAQGqr9uPTv6wNQ/company-logo_400_400/B4DZk2t6GFJAAY-/0/1757559628542?e=1798675200&v=beta&t=57bz8MjjO_goE66KKa9t0tqbEk_GeIb70KokeHsh1RI",
         "avatar": "/media/e42f886c1805e6a8db4e91ef9944.jpg"
       },
       "originalAuthor": null,
@@ -21,8 +69,8 @@
         "group"
       ],
       "remoteImages": [
-        "https://media.licdn.com/dms/image/v2/D4D22AQE07mMZnfZgSg/feedshare-image-high-res/B4DaJTXsY0KoAU-/0/1796695050194?e=1798070400&v=beta&t=Gh1zBQfCRka_clX1ZIgsqG4A6RVisbkLoeTzhzrSnOM",
-        "https://media.licdn.com/dms/image/v2/D4D22AQGoYQOt6baxUA/feedshare-image-high-res/B4DaJTXsZoJkAU-/0/1796695050267?e=1798070400&v=beta&t=f3W12O8BRj39yHG6VHWeYerJfK-LwO9tdWwDYmgUsmQ"
+        "https://media.licdn.com/dms/image/v2/D4D22AQE07mMZnfZgSg/feedshare-image-high-res/B4DaJTXsY0KoAU-/0/1796695050194?e=1798675200&v=beta&t=6udWzDSKJtHqnjkqgK84yCErGvvPpSuyzuGOmy_WTl8",
+        "https://media.licdn.com/dms/image/v2/D4D22AQGoYQOt6baxUA/feedshare-image-high-res/B4DaJTXsZoJkAU-/0/1796695050267?e=1798675200&v=beta&t=ZPlx6HwKy9ETqM5R6KZqXWYUayAEi5CDzunuClquO3E"
       ],
       "images": [
         "/media/1645abb2bc8585095e0a776a0952.jpg",
@@ -30,9 +78,9 @@
       ],
       "cover": "/media/1645abb2bc8585095e0a776a0952.jpg",
       "engagement": {
-        "likes": 3,
+        "likes": 13,
         "comments": 0,
-        "shares": 1
+        "shares": 4
       }
     },
     {
@@ -47,7 +95,7 @@
       "author": {
         "name": "UFFeScience Research Group",
         "url": "https://www.linkedin.com/company/uffescience-research-group/posts",
-        "remoteAvatar": "https://media.licdn.com/dms/image/v2/D4D0BAQGqr9uPTv6wNQ/company-logo_400_400/B4DZk2t6GFJAAY-/0/1757559628542?e=1798070400&v=beta&t=oADDJSKh1SEPCU39DGDJceICnCyyzK54T8kzrZy423s",
+        "remoteAvatar": "https://media.licdn.com/dms/image/v2/D4D0BAQGqr9uPTv6wNQ/company-logo_400_400/B4DZk2t6GFJAAY-/0/1757559628542?e=1798675200&v=beta&t=57bz8MjjO_goE66KKa9t0tqbEk_GeIb70KokeHsh1RI",
         "avatar": "/media/e42f886c1805e6a8db4e91ef9944.jpg"
       },
       "originalAuthor": null,
@@ -55,8 +103,8 @@
         "group"
       ],
       "remoteImages": [
-        "https://media.licdn.com/dms/image/v2/D4D22AQHd5h4h96oMUQ/feedshare-shrink_1280/B4DaI8aCLeJIAI-/0/1796309787931?e=1798070400&v=beta&t=jph9mBSK8ylhKjARUudQhusECUb72KXLXnBM2I2pMog",
-        "https://media.licdn.com/dms/image/v2/D4D22AQF4ayZZqzbPYQ/feedshare-shrink_800/B4DaI8aB.sHYAg-/0/1796309786892?e=1798070400&v=beta&t=YQYWgbYcQYfwr-vusOkl89uUyFq3jj5BVGgeQdrH120"
+        "https://media.licdn.com/dms/image/v2/D4D22AQHd5h4h96oMUQ/feedshare-shrink_1280/B4DaI8aCLeJIAI-/0/1796309787931?e=1798675200&v=beta&t=ShWplh60f5WaOFfJ0pn1vmUewa4CC3fWjSJmQMDVkXE",
+        "https://media.licdn.com/dms/image/v2/D4D22AQF4ayZZqzbPYQ/feedshare-shrink_800/B4DaI8aB.sHYAg-/0/1796309786892?e=1798675200&v=beta&t=3W5cvWRdUpt0C_dhkk0h7NJ9Eo6A6YAyXr93RAQStf4"
       ],
       "images": [
         "/media/d5e17c7ce8743d59f446d7e7688a.jpg",
@@ -64,7 +112,7 @@
       ],
       "cover": "/media/d5e17c7ce8743d59f446d7e7688a.jpg",
       "engagement": {
-        "likes": 25,
+        "likes": 27,
         "comments": 1,
         "shares": 5
       }
@@ -81,7 +129,7 @@
       "author": {
         "name": "UFFeScience Research Group",
         "url": "https://www.linkedin.com/company/uffescience-research-group/posts",
-        "remoteAvatar": "https://media.licdn.com/dms/image/v2/D4D0BAQGqr9uPTv6wNQ/company-logo_400_400/B4DZk2t6GFJAAY-/0/1757559628542?e=1798070400&v=beta&t=oADDJSKh1SEPCU39DGDJceICnCyyzK54T8kzrZy423s",
+        "remoteAvatar": "https://media.licdn.com/dms/image/v2/D4D0BAQGqr9uPTv6wNQ/company-logo_400_400/B4DZk2t6GFJAAY-/0/1757559628542?e=1798675200&v=beta&t=57bz8MjjO_goE66KKa9t0tqbEk_GeIb70KokeHsh1RI",
         "avatar": "/media/e42f886c1805e6a8db4e91ef9944.jpg"
       },
       "originalAuthor": null,
@@ -89,8 +137,8 @@
         "group"
       ],
       "remoteImages": [
-        "https://media.licdn.com/dms/image/v2/D4D22AQHrhjtE_HuGrQ/feedshare-shrink_1280/B4DaI4Of6mKwAI-/0/1796239654996?e=1798070400&v=beta&t=7aT8wYtp0RYns4YeaGUP38OQ1NwIEg0Msg14gZVCI9o",
-        "https://media.licdn.com/dms/image/v2/D4D22AQE-OBn3gJUrBw/feedshare-shrink_1280/B4DaI4OfOYHIAI-/0/1796239651980?e=1798070400&v=beta&t=GC3IeVax3WQOhbkZpQyFh9jr4mSD-tVmmNW59fStD70"
+        "https://media.licdn.com/dms/image/v2/D4D22AQHrhjtE_HuGrQ/feedshare-shrink_1280/B4DaI4Of6mKwAI-/0/1796239654996?e=1798675200&v=beta&t=Z38xI6vWO-EPW65vdUNrSNnmhWBa-8BRgIiL87MKyeU",
+        "https://media.licdn.com/dms/image/v2/D4D22AQE-OBn3gJUrBw/feedshare-shrink_1280/B4DaI4OfOYHIAI-/0/1796239651980?e=1798675200&v=beta&t=4Wv4Lz3dc7bPf7ickMFabguaAclnwsl0iCwrkaLCjCY"
       ],
       "images": [
         "/media/7a469e22c387e2cfa561484631db.jpg",
@@ -115,7 +163,7 @@
       "author": {
         "name": "UFFeScience Research Group",
         "url": "https://www.linkedin.com/company/uffescience-research-group/posts",
-        "remoteAvatar": "https://media.licdn.com/dms/image/v2/D4D0BAQGqr9uPTv6wNQ/company-logo_400_400/B4DZk2t6GFJAAY-/0/1757559628542?e=1798070400&v=beta&t=oADDJSKh1SEPCU39DGDJceICnCyyzK54T8kzrZy423s",
+        "remoteAvatar": "https://media.licdn.com/dms/image/v2/D4D0BAQGqr9uPTv6wNQ/company-logo_400_400/B4DZk2t6GFJAAY-/0/1757559628542?e=1798675200&v=beta&t=57bz8MjjO_goE66KKa9t0tqbEk_GeIb70KokeHsh1RI",
         "avatar": "/media/e42f886c1805e6a8db4e91ef9944.jpg"
       },
       "originalAuthor": null,
@@ -123,8 +171,8 @@
         "group"
       ],
       "remoteImages": [
-        "https://media.licdn.com/dms/image/v2/D4D22AQEdSuIvsvjiuw/feedshare-image-high-res/B4DaIx4h80J8AU-/0/1796133232821?e=1798070400&v=beta&t=rvwJnCCaI-iIWd4bgA9v61x_OL1V-Rl6K9nc46yiHH4",
-        "https://media.licdn.com/dms/image/v2/D4D22AQHSxtUxz-ik8g/feedshare-image-high-res/B4DaIx4h8jGQAQ-/0/1796133232859?e=1798070400&v=beta&t=iCcnI_Eg8K8RDzIGqZzA5wXd-U5DFAp6Bzp3-4uduD4"
+        "https://media.licdn.com/dms/image/v2/D4D22AQEdSuIvsvjiuw/feedshare-image-high-res/B4DaIx4h80J8AU-/0/1796133232821?e=1798675200&v=beta&t=Sl8FO966UYoQmX637lp6hxVMt8e7x5Mxhy9npn0JrTI",
+        "https://media.licdn.com/dms/image/v2/D4D22AQHSxtUxz-ik8g/feedshare-image-high-res/B4DaIx4h8jGQAQ-/0/1796133232859?e=1798675200&v=beta&t=09fII7KFJlNwdMLTgEA7T2zxFGn3HEDPE9Drsz5FAdc"
       ],
       "images": [
         "/media/244b3e546955d6c5441295b19908.jpg",
@@ -149,7 +197,7 @@
       "author": {
         "name": "UFFeScience Research Group",
         "url": "https://www.linkedin.com/company/uffescience-research-group/posts",
-        "remoteAvatar": "https://media.licdn.com/dms/image/v2/D4D0BAQGqr9uPTv6wNQ/company-logo_400_400/B4DZk2t6GFJAAY-/0/1757559628542?e=1798070400&v=beta&t=oADDJSKh1SEPCU39DGDJceICnCyyzK54T8kzrZy423s",
+        "remoteAvatar": "https://media.licdn.com/dms/image/v2/D4D0BAQGqr9uPTv6wNQ/company-logo_400_400/B4DZk2t6GFJAAY-/0/1757559628542?e=1798675200&v=beta&t=57bz8MjjO_goE66KKa9t0tqbEk_GeIb70KokeHsh1RI",
         "avatar": "/media/e42f886c1805e6a8db4e91ef9944.jpg"
       },
       "originalAuthor": null,
@@ -157,14 +205,14 @@
         "group"
       ],
       "remoteImages": [
-        "https://media.licdn.com/dms/image/v2/D4D22AQFleSrRuk68hA/feedshare-image-high-res/B4DaIZe3tIKEAQ-/0/1795723853083?e=1798070400&v=beta&t=rcCGbCe-lcjsFt7M4L8e57dA3MMyQ_XGhobTuC1ipn8"
+        "https://media.licdn.com/dms/image/v2/D4D22AQFleSrRuk68hA/feedshare-image-high-res/B4DaIZe3tIKEAQ-/0/1795723853083?e=1798675200&v=beta&t=xdA3o80wfKmHdhRJCyHPy2L4jFWIK_sEEaAjU53q3Mo"
       ],
       "images": [
         "/media/0e05954225d3a99b4a12b070add2.jpg"
       ],
       "cover": "/media/0e05954225d3a99b4a12b070add2.jpg",
       "engagement": {
-        "likes": 42,
+        "likes": 43,
         "comments": 2,
         "shares": 2
       }
@@ -181,7 +229,7 @@
       "author": {
         "name": "UFFeScience Research Group",
         "url": "https://www.linkedin.com/company/uffescience-research-group/posts",
-        "remoteAvatar": "https://media.licdn.com/dms/image/v2/D4D0BAQGqr9uPTv6wNQ/company-logo_400_400/B4DZk2t6GFJAAY-/0/1757559628542?e=1798070400&v=beta&t=oADDJSKh1SEPCU39DGDJceICnCyyzK54T8kzrZy423s",
+        "remoteAvatar": "https://media.licdn.com/dms/image/v2/D4D0BAQGqr9uPTv6wNQ/company-logo_400_400/B4DZk2t6GFJAAY-/0/1757559628542?e=1798675200&v=beta&t=57bz8MjjO_goE66KKa9t0tqbEk_GeIb70KokeHsh1RI",
         "avatar": "/media/e42f886c1805e6a8db4e91ef9944.jpg"
       },
       "originalAuthor": null,
@@ -189,8 +237,8 @@
         "group"
       ],
       "remoteImages": [
-        "https://media.licdn.com/dms/image/v2/D4D22AQFPGc6qoOy7yg/feedshare-image-high-res/B4DaHllzw_GcAc-/0/1794853256542?e=1798070400&v=beta&t=DWukNtOQQUDQVIexKA1V7dZyffUKtmXZwUsSI_YqrGo",
-        "https://media.licdn.com/dms/image/v2/D4D22AQFX7dhW5uEjQw/feedshare-image-high-res/B4DaHllzwxKsAU-/0/1794853256532?e=1798070400&v=beta&t=d-kKzFiBgKMiyeCCSBXitpXvabNdUyVcvXSRTZbiKkQ"
+        "https://media.licdn.com/dms/image/v2/D4D22AQFPGc6qoOy7yg/feedshare-image-high-res/B4DaHllzw_GcAc-/0/1794853256542?e=1798675200&v=beta&t=Wr4KKbtEQ_1TqPCvUwUgaTo42hUwZgzf33gCyjr6zY4",
+        "https://media.licdn.com/dms/image/v2/D4D22AQFX7dhW5uEjQw/feedshare-image-high-res/B4DaHllzwxKsAU-/0/1794853256532?e=1798675200&v=beta&t=E27pROlpzIHm9in4pYO0YiiCgGG_wPxDBhllGPUaG6c"
       ],
       "images": [
         "/media/6b47cef027dde16648038b19a154.jpg",
@@ -4793,14 +4841,14 @@
       "id": "group",
       "name": "UFFeScience Research Group",
       "url": "https://www.linkedin.com/company/uffescience-research-group",
-      "runId": "3Lsg9qZemLRGrZ8u6",
-      "datasetId": "MIYIY8clLB7ifeeBA",
-      "collectedAt": "2026-12-08T02:00:25.052Z",
+      "runId": "YH5yaHxG5Sr6zDUhB",
+      "datasetId": "SulZKzJhTTdRlt50j",
+      "collectedAt": "2026-12-10T22:14:38.564Z",
       "status": "success",
       "received": 7,
       "limitReached": false
     }
   ],
-  "lastCheckedAt": "2026-12-08T02:00:26.181Z",
-  "lastCollectedAt": "2026-12-08T02:00:25.052Z"
+  "lastCheckedAt": "2026-12-10T22:14:41.186Z",
+  "lastCollectedAt": "2026-12-10T22:14:38.564Z"
 }
