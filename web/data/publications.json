@@ -2,6 +2,38 @@
   "version": 1,
   "posts": [
     {
+      "id": "7537253457150439424",
+      "originalPostId": "7537253457150439424",
+      "slug": "uffescience-research-group-has-a-new-master-7537253457150439424",
+      "title": "🎓 UFFeScience Research Group has a new Master!",
+      "text": "🎓 UFFeScience Research Group has a new Master!\n\nToday, December 11, Italo Portinho defended his master's dissertation at the Instituto de Computação UFF: \"Iterated Racing and Variable Neighborhood Descent for Automatic Parameter Configuration in Multi-Framework ETL Pipelines\".\n\nIn ETL pipelines that combine several frameworks, performance depends on how each framework's parameters are configured, and finding a good configuration is expensive. The work proposes Marin++, which combines the irace configurator with the Variable Neighborhood Descent (VND) metaheuristic to explore successive parameter neighborhoods and escape local minima.\n\nMany thanks to the examining committee for their valuable contributions:\n\nProf. Daniel de Oliveira (UFF)\nProf. Yuri Frota (UFF)\nProf. Isabel Rosseti (UFF)\nProf. Simone Martins (UFF)\nProf. José Maria Monteiro (UFC)\n\nCongratulations, Italo, on this achievement and excellent work! 👏\n\n#UFF #eScience #MastersDefense #ETL #BigData #Metaheuristics #irace #Provenance #AutoTuning",
+      "date": "2026-12-11T20:34:19.582Z",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7537253455791386624",
+      "tag": "Publicação",
+      "author": {
+        "name": "UFFeScience Research Group",
+        "url": "https://www.linkedin.com/company/uffescience-research-group/posts",
+        "remoteAvatar": "https://media.licdn.com/dms/image/v2/D4D0BAQGqr9uPTv6wNQ/company-logo_400_400/B4DZk2t6GFJAAY-/0/1757559628542?e=1798675200&v=beta&t=57bz8MjjO_goE66KKa9t0tqbEk_GeIb70KokeHsh1RI",
+        "avatar": "/media/e42f886c1805e6a8db4e91ef9944.jpg"
+      },
+      "originalAuthor": null,
+      "sourceIds": [
+        "group"
+      ],
+      "remoteImages": [
+        "https://media.licdn.com/dms/image/v2/D4D22AQFtFscbYrjmww/feedshare-image-high-res/B4DaJm0E8fHYAU-/0/1797021258222?e=1798675200&v=beta&t=dWh_IMkatDDsGE0Nyz3HW3nEH_f6R2SoryYmGy9fugY"
+      ],
+      "images": [
+        "/media/6b2038e8123fe9cb9d2e2062447c.jpg"
+      ],
+      "cover": "/media/6b2038e8123fe9cb9d2e2062447c.jpg",
+      "engagement": {
+        "likes": 2,
+        "comments": 0,
+        "shares": 1
+      }
+    },
+    {
       "id": "7536914854327214080",
       "originalPostId": "7536914854327214080",
       "slug": "undergraduate-thesis-defense-season-at-uffescience-research-group-7536914854327214080",
@@ -44,7 +76,7 @@
       ],
       "cover": "/media/8a58636c360c614eeb3b97238dd1.jpg",
       "engagement": {
-        "likes": 2,
+        "likes": 25,
         "comments": 0,
         "shares": 1
       }
@@ -4841,14 +4873,14 @@
       "id": "group",
       "name": "UFFeScience Research Group",
       "url": "https://www.linkedin.com/company/uffescience-research-group",
-      "runId": "YH5yaHxG5Sr6zDUhB",
-      "datasetId": "SulZKzJhTTdRlt50j",
-      "collectedAt": "2026-12-10T22:14:38.564Z",
+      "runId": "YxJKDz17nbDzjdbWq",
+      "datasetId": "9xNo7yGbNKflMw0Sh",
+      "collectedAt": "2026-12-11T20:37:03.720Z",
       "status": "success",
-      "received": 7,
+      "received": 8,
       "limitReached": false
     }
   ],
-  "lastCheckedAt": "2026-12-10T22:14:41.186Z",
-  "lastCollectedAt": "2026-12-10T22:14:38.564Z"
+  "lastCheckedAt": "2026-12-11T20:37:05.651Z",
+  "lastCollectedAt": "2026-12-11T20:37:03.720Z"
 }
