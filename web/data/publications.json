@@ -2,6 +2,38 @@
   "version": 1,
   "posts": [
     {
+      "id": "7541856711230431233",
+      "originalPostId": "7541856711230431233",
+      "slug": "feliz-natal-do-uffescience-research-group-7541856711230431233",
+      "title": "🎄 Feliz Natal do UFFeScience Research Group!",
+      "text": "🎄 Feliz Natal do UFFeScience Research Group!\n\nAos nossos alunos, ex-alunos, colaboradores e parceiros: obrigado pelas ideias, pelos experimentos, pelas revisões e pelos deadlines madrugada adentro que compartilhamos em 2026.\n\nDesejamos a todos boas festas e um 2027 com muita saúde, resultados reprodutíveis e nenhum full table scan. ✨\n\n#FelizNatal #UFF #eScience #BancoDeDados #CiênciaDeDados",
+      "date": "2026-12-24T13:26:00.879Z",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7541856710294970368",
+      "tag": "Publicação",
+      "author": {
+        "name": "UFFeScience Research Group",
+        "url": "https://www.linkedin.com/company/uffescience-research-group/posts",
+        "remoteAvatar": "https://media.licdn.com/dms/image/v2/D4D0BAQGqr9uPTv6wNQ/company-logo_400_400/B4DZk2t6GFJAAY-/0/1757559628542?e=1799884800&v=beta&t=kzTJdh06ngKIzovfqUaXFYzLaGK8kClmZPyFiwuAgtk",
+        "avatar": "/media/e42f886c1805e6a8db4e91ef9944.jpg"
+      },
+      "originalAuthor": null,
+      "sourceIds": [
+        "group"
+      ],
+      "remoteImages": [
+        "https://media.licdn.com/dms/image/v2/D4D22AQGPkgpYqDrucQ/feedshare-image-high-res/B4DaKoOt5zJAAU-/0/1798118760274?e=1799884800&v=beta&t=w8iLtfNsryGsqHkXEnnR5crmyMZl7W6lbbMVMs98bRw"
+      ],
+      "images": [
+        "/media/34f4034cb4bc86fa6822fd106b2b.jpg"
+      ],
+      "cover": "/media/34f4034cb4bc86fa6822fd106b2b.jpg",
+      "engagement": {
+        "likes": 2,
+        "comments": 0,
+        "shares": 1
+      }
+    },
+    {
       "id": "7541292855093436416",
       "originalPostId": "7540999611629334528",
       "slug": "mission-in-bordeaux-france-7541292855093436416",
@@ -32,7 +64,7 @@
       ],
       "cover": "/media/28bd1adedc6caab2b6bfacdd34e9.jpg",
       "engagement": {
-        "likes": 28,
+        "likes": 38,
         "comments": 1,
         "shares": 1
       }
@@ -4945,14 +4977,14 @@
       "id": "group",
       "name": "UFFeScience Research Group",
       "url": "https://www.linkedin.com/company/uffescience-research-group",
-      "runId": "neRRAUtpDeqqcWF4E",
-      "datasetId": "VYNlfb4kFJRy4qOg3",
-      "collectedAt": "2026-12-23T00:07:03.013Z",
+      "runId": "zuRdLG6Ar5dcVfrKG",
+      "datasetId": "DTTUW0fIEFIj7qSVx",
+      "collectedAt": "2026-12-24T13:28:46.367Z",
       "status": "success",
-      "received": 9,
+      "received": 10,
       "limitReached": false
     }
   ],
-  "lastCheckedAt": "2026-12-23T00:07:06.340Z",
-  "lastCollectedAt": "2026-12-23T00:07:03.013Z"
+  "lastCheckedAt": "2026-12-24T13:28:51.473Z",
+  "lastCollectedAt": "2026-12-24T13:28:46.367Z"
 }

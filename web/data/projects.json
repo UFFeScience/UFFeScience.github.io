@@ -632,7 +632,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:47.527Z"
+      "fetchedAt": "2026-12-24T13:28:25.280Z"
     },
     "akoflow": {
       "contributors": [
@@ -1966,7 +1966,7 @@
       ],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:45.520Z"
+      "fetchedAt": "2026-12-24T13:28:22.957Z"
     },
     "akoflow-examples": {
       "contributors": [
@@ -3280,7 +3280,7 @@
       ],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:46.122Z"
+      "fetchedAt": "2026-12-24T13:28:23.641Z"
     },
     "akoflow-desktop": {
       "contributors": [
@@ -3311,7 +3311,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:47.467Z"
+      "fetchedAt": "2026-12-24T13:28:25.590Z"
     },
     "sscad-2026": {
       "contributors": [
@@ -3324,14 +3324,14 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:47.203Z"
+      "fetchedAt": "2026-12-24T13:28:25.228Z"
     },
     "flexe_plus": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:47.720Z"
+      "fetchedAt": "2026-12-24T13:28:25.580Z"
     },
     "FedObserve": {
       "contributors": [
@@ -3344,7 +3344,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:47.813Z"
+      "fetchedAt": "2026-12-24T13:28:26.100Z"
     },
     "anchor": {
       "contributors": [
@@ -3410,7 +3410,7 @@
       ],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:46.463Z"
+      "fetchedAt": "2026-12-24T13:28:24.094Z"
     },
     "phylotreeminer": {
       "contributors": [
@@ -3489,14 +3489,14 @@
       ],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:46.947Z"
+      "fetchedAt": "2026-12-24T13:28:24.724Z"
     },
     "jidm-analysis": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:48.025Z"
+      "fetchedAt": "2026-12-24T13:28:25.862Z"
     },
     "triptych": {
       "contributors": [
@@ -3509,7 +3509,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:48.095Z"
+      "fetchedAt": "2026-12-24T13:28:26.123Z"
     },
     "UTK-PROV": {
       "contributors": [
@@ -3522,7 +3522,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:48.292Z"
+      "fetchedAt": "2026-12-24T13:28:26.433Z"
     },
     "denethor": {
       "contributors": [
@@ -3567,14 +3567,14 @@
       ],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:44.730Z"
+      "fetchedAt": "2026-12-24T13:28:21.593Z"
     },
     "llm-clinical-analysis": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:48.410Z"
+      "fetchedAt": "2026-12-24T13:28:26.389Z"
     },
     "MemoirGRASP": {
       "contributors": [
@@ -3587,7 +3587,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:48.582Z"
+      "fetchedAt": "2026-12-24T13:28:26.673Z"
     },
     ".github": {
       "contributors": [
@@ -3600,7 +3600,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:48.697Z"
+      "fetchedAt": "2026-12-24T13:28:26.773Z"
     },
     "akoflow-example-wf-etl-clothing": {
       "contributors": [
@@ -3613,7 +3613,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:48.930Z"
+      "fetchedAt": "2026-12-24T13:28:26.961Z"
     },
     "akoflow-driver-dataverse-uploader": {
       "contributors": [
@@ -3626,7 +3626,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:48.975Z"
+      "fetchedAt": "2026-12-24T13:28:27.254Z"
     },
     "protector": {
       "contributors": [
@@ -3639,7 +3639,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:49.212Z"
+      "fetchedAt": "2026-12-24T13:28:27.238Z"
     },
     "akoflow-driver-gcs-uploader": {
       "contributors": [
@@ -3652,7 +3652,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:49.401Z"
+      "fetchedAt": "2026-12-24T13:28:27.615Z"
     },
     "akoflow-driver-s3-uploader": {
       "contributors": [
@@ -3665,7 +3665,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:49.538Z"
+      "fetchedAt": "2026-12-24T13:28:27.547Z"
     },
     "-PROVGov-SoS": {
       "contributors": [],
@@ -3718,7 +3718,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:49.660Z"
+      "fetchedAt": "2026-12-24T13:28:27.872Z"
     },
     "SciCumulus": {
       "contributors": [
@@ -4096,7 +4096,7 @@
       ],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:46.157Z"
+      "fetchedAt": "2026-12-24T13:28:23.595Z"
     },
     "akorunner": {
       "contributors": [
@@ -4135,7 +4135,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:49.806Z"
+      "fetchedAt": "2026-12-24T13:28:28.199Z"
     },
     "cyclops": {
       "contributors": [
@@ -4198,7 +4198,7 @@
       ],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:44.744Z"
+      "fetchedAt": "2026-12-24T13:28:21.674Z"
     },
     "arani": {
       "contributors": [
@@ -4211,7 +4211,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:49.972Z"
+      "fetchedAt": "2026-12-24T13:28:28.154Z"
     },
     "CrimeDashboard": {
       "contributors": [
@@ -4242,7 +4242,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:50.065Z"
+      "fetchedAt": "2026-12-24T13:28:28.756Z"
     },
     "dlprov": {
       "contributors": [
@@ -4255,7 +4255,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:50.275Z"
+      "fetchedAt": "2026-12-24T13:28:28.784Z"
     },
     "Flower-PROV": {
       "contributors": [
@@ -4273,7 +4273,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:50.403Z"
+      "fetchedAt": "2026-12-24T13:28:29.043Z"
     },
     "marin": {
       "contributors": [
@@ -4300,7 +4300,7 @@
       ],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:46.539Z"
+      "fetchedAt": "2026-12-24T13:28:24.033Z"
     },
     "lsst-uff": {
       "contributors": [
@@ -4325,21 +4325,21 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:50.573Z"
+      "fetchedAt": "2026-12-24T13:28:29.057Z"
     },
     "okinawa": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:50.659Z"
+      "fetchedAt": "2026-12-24T13:28:29.303Z"
     },
     "GRASPCC-LB": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:50.852Z"
+      "fetchedAt": "2026-12-24T13:28:29.461Z"
     },
     "MAESTRO": {
       "contributors": [
@@ -4352,7 +4352,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:50.929Z"
+      "fetchedAt": "2026-12-24T13:28:29.764Z"
     },
     "REPLACE": {
       "contributors": [
@@ -4370,7 +4370,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:51.125Z"
+      "fetchedAt": "2026-12-24T13:28:30.002Z"
     },
     "NMFSt.P": {
       "contributors": [
@@ -4388,7 +4388,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:51.192Z"
+      "fetchedAt": "2026-12-24T13:28:30.299Z"
     },
     "SAMbA": {
       "contributors": [
@@ -4411,7 +4411,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:51.426Z"
+      "fetchedAt": "2026-12-24T13:28:30.470Z"
     },
     "SambA-SciPhy": {
       "contributors": [
@@ -4429,7 +4429,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:51.494Z"
+      "fetchedAt": "2026-12-24T13:28:30.620Z"
     },
     "ALTES": {
       "contributors": [
@@ -4447,7 +4447,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:51.696Z"
+      "fetchedAt": "2026-12-24T13:28:30.962Z"
     },
     "instructor": {
       "contributors": [
@@ -4473,7 +4473,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:51.759Z"
+      "fetchedAt": "2026-12-24T13:28:30.891Z"
     },
     "TiME": {
       "contributors": [
@@ -4486,7 +4486,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:51.987Z"
+      "fetchedAt": "2026-12-24T13:28:31.178Z"
     },
     "CrimeRoutes": {
       "contributors": [],
@@ -4500,7 +4500,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:52.255Z"
+      "fetchedAt": "2026-12-24T13:28:31.445Z"
     },
     "DfAnalyzer": {
       "contributors": [
@@ -4518,7 +4518,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:52.147Z"
+      "fetchedAt": "2026-12-24T13:28:31.708Z"
     },
     "Hurricane": {
       "contributors": [
@@ -4531,7 +4531,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:52.438Z"
+      "fetchedAt": "2026-12-24T13:28:31.850Z"
     },
     "Polyflow": {
       "contributors": [
@@ -4544,7 +4544,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:52.548Z"
+      "fetchedAt": "2026-12-24T13:28:32.011Z"
     },
     "bioprov": {
       "contributors": [
@@ -4562,14 +4562,14 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:52.712Z"
+      "fetchedAt": "2026-12-24T13:28:32.303Z"
     },
     "newscollab": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:52.812Z"
+      "fetchedAt": "2026-12-24T13:28:32.293Z"
     },
     "ReASSIgN": {
       "contributors": [
@@ -4582,7 +4582,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:52.973Z"
+      "fetchedAt": "2026-12-24T13:28:32.563Z"
     },
     "orbiter": {
       "contributors": [
@@ -4595,14 +4595,14 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:53.088Z"
+      "fetchedAt": "2026-12-24T13:28:32.755Z"
     },
     "dimply": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:53.402Z"
+      "fetchedAt": "2026-12-24T13:28:33.071Z"
     },
     "diversity_browsing": {
       "contributors": [
@@ -4615,7 +4615,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:53.237Z"
+      "fetchedAt": "2026-12-24T13:28:33.182Z"
     },
     "uff_snap": {
       "contributors": [],
@@ -4629,7 +4629,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:53.491Z"
+      "fetchedAt": "2026-12-24T13:28:33.348Z"
     },
     "OntoExpLine": {
       "contributors": [
@@ -4642,7 +4642,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:53.673Z"
+      "fetchedAt": "2026-12-24T13:28:33.473Z"
     },
     "LetItRain": {
       "contributors": [
@@ -4668,7 +4668,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:53.852Z"
+      "fetchedAt": "2026-12-24T13:28:33.676Z"
     },
     "POStURE": {
       "contributors": [
@@ -4686,7 +4686,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:53.946Z"
+      "fetchedAt": "2026-12-24T13:28:33.885Z"
     },
     "Phenomanager": {
       "contributors": [
@@ -4699,7 +4699,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:54.129Z"
+      "fetchedAt": "2026-12-24T13:28:34.127Z"
     },
     "OFIP": {
       "contributors": [],
@@ -4719,7 +4719,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:54.379Z"
+      "fetchedAt": "2026-12-24T13:28:34.391Z"
     },
     "Wf-GPU": {
       "contributors": [
@@ -4737,14 +4737,14 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:54.283Z"
+      "fetchedAt": "2026-12-24T13:28:34.266Z"
     },
     "LDA-DB": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:54.538Z"
+      "fetchedAt": "2026-12-24T13:28:34.594Z"
     },
     "Myria": {
       "contributors": [
@@ -4757,14 +4757,14 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:54.643Z"
+      "fetchedAt": "2026-12-24T13:28:34.654Z"
     },
     "SciManager": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:54.946Z"
+      "fetchedAt": "2026-12-24T13:28:34.967Z"
     },
     "PRELUDE": {
       "contributors": [
@@ -4777,7 +4777,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:54.808Z"
+      "fetchedAt": "2026-12-24T13:28:35.101Z"
     },
     "Df-ASet": {
       "contributors": [
@@ -4790,7 +4790,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:55.121Z"
+      "fetchedAt": "2026-12-24T13:28:35.226Z"
     },
     "Tennis-Analytics": {
       "contributors": [
@@ -4803,7 +4803,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:55.229Z"
+      "fetchedAt": "2026-12-24T13:28:35.443Z"
     },
     "C-ParGRES": {
       "contributors": [
@@ -4816,14 +4816,14 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:55.443Z"
+      "fetchedAt": "2026-12-24T13:28:35.488Z"
     },
     "OPTIC": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:55.723Z"
+      "fetchedAt": "2026-12-24T13:28:35.733Z"
     },
     "CRiMINaL": {
       "contributors": [
@@ -4841,14 +4841,14 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:55.564Z"
+      "fetchedAt": "2026-12-24T13:28:36.117Z"
     },
     "FTT": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:56.013Z"
+      "fetchedAt": "2026-12-24T13:28:36.378Z"
     },
     "Cognitive-Game-Analytics": {
       "contributors": [
@@ -4861,21 +4861,21 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:55.863Z"
+      "fetchedAt": "2026-12-24T13:28:36.132Z"
     },
     "FFT": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:56.140Z"
+      "fetchedAt": "2026-12-24T13:28:36.413Z"
     },
     "CognitiveTraining": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:56.319Z"
+      "fetchedAt": "2026-12-24T13:28:36.673Z"
     },
     "Systematic-Mapping-of-Software-Requirements-Negotiation-Techniques": {
       "contributors": [
@@ -4888,7 +4888,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:56.584Z"
+      "fetchedAt": "2026-12-24T13:28:36.967Z"
     },
     "PredFail": {
       "contributors": [
@@ -4901,14 +4901,14 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:56.402Z"
+      "fetchedAt": "2026-12-24T13:28:36.870Z"
     },
     "Tupi": {
       "contributors": [],
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:56.887Z"
+      "fetchedAt": "2026-12-24T13:28:37.249Z"
     },
     "SciAgile": {
       "contributors": [
@@ -4926,7 +4926,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:56.687Z"
+      "fetchedAt": "2026-12-24T13:28:37.220Z"
     },
     "Spielzyklus": {
       "contributors": [
@@ -4939,7 +4939,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:56.956Z"
+      "fetchedAt": "2026-12-24T13:28:37.495Z"
     },
     "ParGRES": {
       "contributors": [
@@ -4952,13 +4952,13 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:57.173Z"
+      "fetchedAt": "2026-12-24T13:28:37.669Z"
     },
     "gawa": {
       "contributors": [
         {
           "actor": "crisingulani",
-          "avatar": "/media/bbe8ed0e79ecb7df31a45574ca73.png",
+          "avatar": "/media/5dc245cdf7e414f254335a4bcbba.png",
           "profileUrl": "https://github.com/crisingulani"
         },
         {
@@ -4975,7 +4975,7 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:47.159Z"
+      "fetchedAt": "2026-12-24T13:28:24.930Z"
     },
     "akoflow-community-explorer": {
       "contributors": [
@@ -4986,6 +4986,396 @@
         }
       ],
       "updates": [
+        {
+          "id": "24734735652",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "updated a task",
+          "title": "[Candidate]: dtaianomaly — Standardized Time Series Anomaly Detection Benchmark with Range and VUS Metrics (KU Leuven, 2025)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1587",
+          "category": "Tasks",
+          "date": "2026-12-24T13:02:23Z"
+        },
+        {
+          "id": "24734735319",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "opened a task",
+          "title": "[Candidate]: dtaianomaly — Standardized Time Series Anomaly Detection Benchmark with Range and VUS Metrics (KU Leuven, 2025)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1587",
+          "category": "Tasks",
+          "date": "2026-12-24T13:02:23Z"
+        },
+        {
+          "id": "24728402100",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "opened a task",
+          "title": "[Candidate]: crepes — Standard, Normalized, Mondrian Conformal Regressors and Conformal Predictive Systems (COPA 2022)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1586",
+          "category": "Tasks",
+          "date": "2026-12-24T12:02:04Z"
+        },
+        {
+          "id": "24728399765",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "updated a task",
+          "title": "[Candidate]: crepes — Standard, Normalized, Mondrian Conformal Regressors and Conformal Predictive Systems (COPA 2022)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1586",
+          "category": "Tasks",
+          "date": "2026-12-24T12:02:03Z"
+        },
+        {
+          "id": "24722199628",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "opened a task",
+          "title": "[Candidate]: NGBoost — Natural Gradient Boosting for Probabilistic Regression and Uncertainty Quantification (ICML 2020)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1585",
+          "category": "Tasks",
+          "date": "2026-12-24T11:02:08Z"
+        },
+        {
+          "id": "24722198667",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "updated a task",
+          "title": "[Candidate]: NGBoost — Natural Gradient Boosting for Probabilistic Regression and Uncertainty Quantification (ICML 2020)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1585",
+          "category": "Tasks",
+          "date": "2026-12-24T11:02:07Z"
+        },
+        {
+          "id": "24716110037",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "updated a task",
+          "title": "[Candidate]: DiCE (FAT* 2020) — Diverse Counterfactual Explanations for Tabular Classifiers on CPU",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1584",
+          "category": "Tasks",
+          "date": "2026-12-24T10:03:54Z"
+        },
+        {
+          "id": "24716109727",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "opened a task",
+          "title": "[Candidate]: DiCE (FAT* 2020) — Diverse Counterfactual Explanations for Tabular Classifiers on CPU",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1584",
+          "category": "Tasks",
+          "date": "2026-12-24T10:03:54Z"
+        },
+        {
+          "id": "24709481962",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "updated a task",
+          "title": "[Candidate]: SUOD — Accelerating Large-Scale Unsupervised Heterogeneous Outlier Detection (MLSys 2021)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1583",
+          "category": "Tasks",
+          "date": "2026-12-24T09:01:46Z"
+        },
+        {
+          "id": "24709481568",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "opened a task",
+          "title": "[Candidate]: SUOD — Accelerating Large-Scale Unsupervised Heterogeneous Outlier Detection (MLSys 2021)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1583",
+          "category": "Tasks",
+          "date": "2026-12-24T09:01:46Z"
+        },
+        {
+          "id": "24703219471",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "opened a task",
+          "title": "[Candidate]: skpro — Probabilistic Supervised Regression with Proper Scoring Rules and Heteroscedastic Calibration (arXiv:1801.00753)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1582",
+          "category": "Tasks",
+          "date": "2026-12-24T08:01:59Z"
+        },
+        {
+          "id": "24703205613",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "updated a task",
+          "title": "[Candidate]: skpro — Probabilistic Supervised Regression with Proper Scoring Rules and Heteroscedastic Calibration (arXiv:1801.00753)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1582",
+          "category": "Tasks",
+          "date": "2026-12-24T08:01:49Z"
+        },
+        {
+          "id": "24697295254",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "updated a task",
+          "title": "[Candidate]: FLAML — Cost-Frugal AutoML and Hyperparameter Optimization CPU Benchmark (MLSys 2021)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1581",
+          "category": "Tasks",
+          "date": "2026-12-24T07:02:54Z"
+        },
+        {
+          "id": "24697294009",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "opened a task",
+          "title": "[Candidate]: FLAML — Cost-Frugal AutoML and Hyperparameter Optimization CPU Benchmark (MLSys 2021)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1581",
+          "category": "Tasks",
+          "date": "2026-12-24T07:02:53Z"
+        },
+        {
+          "id": "24691512037",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "updated a task",
+          "title": "[Candidate]: Fast symbolic time-series approximation, tolerance-alphabet Pareto analysis, and shared-codebook classification with fABBA and JABBA (JOSS 2024)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1580",
+          "category": "Tasks",
+          "date": "2026-12-24T06:02:10Z"
+        },
+        {
+          "id": "24691511852",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "opened a task",
+          "title": "[Candidate]: Fast symbolic time-series approximation, tolerance-alphabet Pareto analysis, and shared-codebook classification with fABBA and JABBA (JOSS 2024)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1580",
+          "category": "Tasks",
+          "date": "2026-12-24T06:02:09Z"
+        },
+        {
+          "id": "24685993056",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "updated a task",
+          "title": "[Candidate]: coverforest — Conformal prediction intervals and regularized sets with Random Forests CPU benchmark (Neurocomputing 2026)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1579",
+          "category": "Tasks",
+          "date": "2026-12-24T05:01:48Z"
+        },
+        {
+          "id": "24685992953",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "opened a task",
+          "title": "[Candidate]: coverforest — Conformal prediction intervals and regularized sets with Random Forests CPU benchmark (Neurocomputing 2026)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1579",
+          "category": "Tasks",
+          "date": "2026-12-24T05:01:48Z"
+        },
+        {
+          "id": "24680681986",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "updated a task",
+          "title": "[Candidate]: BayesO — Bayesian optimization acquisition and surrogate ablation benchmark (JOSS 2023)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1578",
+          "category": "Tasks",
+          "date": "2026-12-24T04:01:57Z"
+        },
+        {
+          "id": "24680681749",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "opened a task",
+          "title": "[Candidate]: BayesO — Bayesian optimization acquisition and surrogate ablation benchmark (JOSS 2023)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1578",
+          "category": "Tasks",
+          "date": "2026-12-24T04:01:57Z"
+        },
+        {
+          "id": "24675263731",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "opened a task",
+          "title": "[Candidate]: Divisive hierarchical clustering benchmark across DePDDP, IPDDP, KMPDDP, PDDP, BisectingKmeans, and MDH with HiPart (JOSS 2023)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1577",
+          "category": "Tasks",
+          "date": "2026-12-24T03:02:03Z"
+        },
+        {
+          "id": "24675259265",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "updated a task",
+          "title": "[Candidate]: Divisive hierarchical clustering benchmark across DePDDP, IPDDP, KMPDDP, PDDP, BisectingKmeans, and MDH with HiPart (JOSS 2023)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1577",
+          "category": "Tasks",
+          "date": "2026-12-24T03:02:00Z"
+        },
+        {
+          "id": "24669942072",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "updated a task",
+          "title": "[Candidate]: MLxtend — Sequential feature selection, stacking ensemble, and statistical model evaluation on CPU (JOSS 2018)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1576",
+          "category": "Tasks",
+          "date": "2026-12-24T02:04:37Z"
+        },
+        {
+          "id": "24669941924",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "opened a task",
+          "title": "[Candidate]: MLxtend — Sequential feature selection, stacking ensemble, and statistical model evaluation on CPU (JOSS 2018)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1576",
+          "category": "Tasks",
+          "date": "2026-12-24T02:04:37Z"
+        },
+        {
+          "id": "24663988247",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "updated a task",
+          "title": "[Candidate]: Intrinsically interpretable rule and tree-sum models benchmark with imodels (JOSS 2021)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1575",
+          "category": "Tasks",
+          "date": "2026-12-24T01:01:29Z"
+        },
+        {
+          "id": "24663987982",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "opened a task",
+          "title": "[Candidate]: Intrinsically interpretable rule and tree-sum models benchmark with imodels (JOSS 2021)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1575",
+          "category": "Tasks",
+          "date": "2026-12-24T01:01:29Z"
+        },
+        {
+          "id": "24658253658",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "updated a task",
+          "title": "[Candidate]: dalex — Model-Agnostic Explainability and Group Fairness Auditing Pipeline (JMLR 2021)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1574",
+          "category": "Tasks",
+          "date": "2026-12-24T00:02:20Z"
+        },
+        {
+          "id": "24658253498",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "opened a task",
+          "title": "[Candidate]: dalex — Model-Agnostic Explainability and Group Fairness Auditing Pipeline (JMLR 2021)",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1574",
+          "category": "Tasks",
+          "date": "2026-12-24T00:02:20Z"
+        },
+        {
+          "id": "24652313165",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "updated a task",
+          "title": "[Candidate]: Unified time-series anomaly detection, post-rule ensemble calibration, and multi-horizon forecasting with Merlion",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1573",
+          "category": "Tasks",
+          "date": "2026-12-23T23:02:33Z"
+        },
+        {
+          "id": "24652313144",
+          "project": "akoflow-community-explorer",
+          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
+          "actor": "openbotgit[bot]",
+          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
+          "profileUrl": "https://github.com/openbotgit[bot]",
+          "action": "opened a task",
+          "title": "[Candidate]: Unified time-series anomaly detection, post-rule ensemble calibration, and multi-horizon forecasting with Merlion",
+          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1573",
+          "category": "Tasks",
+          "date": "2026-12-23T23:02:33Z"
+        },
         {
           "id": "24493788091",
           "project": "akoflow-community-explorer",
@@ -5895,401 +6285,11 @@
           "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1454",
           "category": "Tasks",
           "date": "2026-12-18T22:02:36Z"
-        },
-        {
-          "id": "24025333134",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "opened a task",
-          "title": "[Candidate]: Augmenty — Structured NLP text and NER-span alignment augmentation benchmark in Python (JOSS 2024)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1454",
-          "category": "Tasks",
-          "date": "2026-12-18T22:02:35Z"
-        },
-        {
-          "id": "24021302997",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "joined a discussion",
-          "title": "[Candidate]: Sentinel — Signal validation and CPU anomaly detection benchmark for enterprise log telemetry (JOSS 2026)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1420#issuecomment-7853575419",
-          "category": "Discussion",
-          "date": "2026-12-18T21:16:11Z"
-        },
-        {
-          "id": "24021300836",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "joined a discussion",
-          "title": "[Candidate]: fuzzyclara — Subsampling-based fuzzy medoid clustering (CLARA + fuzzy-k-medoids) CPU benchmark in R (JOSS 2025)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1421#issuecomment-7853574974",
-          "category": "Discussion",
-          "date": "2026-12-18T21:16:10Z"
-        },
-        {
-          "id": "24020965228",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "completed a task",
-          "title": "[Candidate]: Adaptive Resonance Lib (artlib) — Offline CPU benchmark of vigilance-controlled ART clustering (FuzzyART, GaussianART, HypersphereART) (JOSS 2025)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1419",
-          "category": "Tasks",
-          "date": "2026-12-18T21:12:32Z"
-        },
-        {
-          "id": "24020962946",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "updated a task",
-          "title": "[Candidate]: Adaptive Resonance Lib (artlib) — Offline CPU benchmark of vigilance-controlled ART clustering (FuzzyART, GaussianART, HypersphereART) (JOSS 2025)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1419",
-          "category": "Tasks",
-          "date": "2026-12-18T21:12:30Z"
-        },
-        {
-          "id": "24020962644",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "joined a discussion",
-          "title": "[Candidate]: Adaptive Resonance Lib (artlib) — Offline CPU benchmark of vigilance-controlled ART clustering (FuzzyART, GaussianART, HypersphereART) (JOSS 2025)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1419#issuecomment-7853494063",
-          "category": "Discussion",
-          "date": "2026-12-18T21:12:29Z"
-        },
-        {
-          "id": "24020029961",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "updated a task",
-          "title": "[Candidate]: fABBA — Fast symbolic time-series approximation, sorting benchmark, and JABBA shared-codebook classification in Python (JOSS 2024)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1453",
-          "category": "Tasks",
-          "date": "2026-12-18T21:02:21Z"
-        },
-        {
-          "id": "24020029789",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "opened a task",
-          "title": "[Candidate]: fABBA — Fast symbolic time-series approximation, sorting benchmark, and JABBA shared-codebook classification in Python (JOSS 2024)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1453",
-          "category": "Tasks",
-          "date": "2026-12-18T21:02:20Z"
-        },
-        {
-          "id": "24018939260",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "joined a discussion",
-          "title": "[Candidate]: Adaptive Resonance Lib (artlib) — Offline CPU benchmark of vigilance-controlled ART clustering (FuzzyART, GaussianART, HypersphereART) (JOSS 2025)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1419#issuecomment-7852990062",
-          "category": "Discussion",
-          "date": "2026-12-18T20:50:32Z"
-        },
-        {
-          "id": "24018742972",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "completed a task",
-          "title": "[Candidate]: Explabox — Standardized four-step CPU auditing (Explore, Examine, Expose, Explain) of text classifiers (JOSS 2025)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1418",
-          "category": "Tasks",
-          "date": "2026-12-18T20:48:17Z"
-        },
-        {
-          "id": "24018740331",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "updated a task",
-          "title": "[Candidate]: Explabox — Standardized four-step CPU auditing (Explore, Examine, Expose, Explain) of text classifiers (JOSS 2025)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1418",
-          "category": "Tasks",
-          "date": "2026-12-18T20:48:15Z"
-        },
-        {
-          "id": "24018738868",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "joined a discussion",
-          "title": "[Candidate]: Explabox — Standardized four-step CPU auditing (Explore, Examine, Expose, Explain) of text classifiers (JOSS 2025)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1418#issuecomment-7852935071",
-          "category": "Discussion",
-          "date": "2026-12-18T20:48:13Z"
-        },
-        {
-          "id": "24014612062",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "updated a task",
-          "title": "[Candidate]: TransitionsInTimeseries.jl — Critical Slowing Down early-warning indicators, window sweep, and surrogate significance in Julia (JOSS 2024)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1452",
-          "category": "Tasks",
-          "date": "2026-12-18T20:02:58Z"
-        },
-        {
-          "id": "24014611799",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "opened a task",
-          "title": "[Candidate]: TransitionsInTimeseries.jl — Critical Slowing Down early-warning indicators, window sweep, and surrogate significance in Julia (JOSS 2024)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1452",
-          "category": "Tasks",
-          "date": "2026-12-18T20:02:58Z"
-        },
-        {
-          "id": "24009629891",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "joined a discussion",
-          "title": "[Candidate]: Explabox — Standardized four-step CPU auditing (Explore, Examine, Expose, Explain) of text classifiers (JOSS 2025)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1418#issuecomment-7850671516",
-          "category": "Discussion",
-          "date": "2026-12-18T19:10:30Z"
-        },
-        {
-          "id": "24009307914",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "completed a task",
-          "title": "[Candidate]: Turftopic — Offline CPU contextual topic-modeling benchmark comparing KeyNMF, S³, and GMM (JOSS 2025)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1417",
-          "category": "Tasks",
-          "date": "2026-12-18T19:07:17Z"
-        },
-        {
-          "id": "24009304600",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "updated a task",
-          "title": "[Candidate]: Turftopic — Offline CPU contextual topic-modeling benchmark comparing KeyNMF, S³, and GMM (JOSS 2025)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1417",
-          "category": "Tasks",
-          "date": "2026-12-18T19:07:15Z"
-        },
-        {
-          "id": "24009303635",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "joined a discussion",
-          "title": "[Candidate]: Turftopic — Offline CPU contextual topic-modeling benchmark comparing KeyNMF, S³, and GMM (JOSS 2025)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1417#issuecomment-7850596025",
-          "category": "Discussion",
-          "date": "2026-12-18T19:07:13Z"
-        },
-        {
-          "id": "30798571963",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "updated the project",
-          "title": "",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "category": "Development",
-          "date": "2026-12-18T19:07:03Z"
-        },
-        {
-          "id": "24008812412",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "updated a task",
-          "title": "[Candidate]: rjaf — Regularized Joint Assignment Forest with treatment-arm clustering benchmark in R/C++ (JOSS 2025)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1451",
-          "category": "Tasks",
-          "date": "2026-12-18T19:02:15Z"
-        },
-        {
-          "id": "24008812088",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "opened a task",
-          "title": "[Candidate]: rjaf — Regularized Joint Assignment Forest with treatment-arm clustering benchmark in R/C++ (JOSS 2025)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1451",
-          "category": "Tasks",
-          "date": "2026-12-18T19:02:15Z"
-        },
-        {
-          "id": "24005190211",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "joined a discussion",
-          "title": "[Candidate]: Turftopic — Offline CPU contextual topic-modeling benchmark comparing KeyNMF, S³, and GMM (JOSS 2025)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1417#issuecomment-7849606298",
-          "category": "Discussion",
-          "date": "2026-12-18T18:25:39Z"
-        },
-        {
-          "id": "24005063652",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "completed a task",
-          "title": "[Candidate]: aweSOM — CPU-accelerated Self-Organizing Map and Statistically Combined Ensemble clustering benchmark (JOSS 2025)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1416",
-          "category": "Tasks",
-          "date": "2026-12-18T18:24:25Z"
-        },
-        {
-          "id": "24005060797",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "updated a task",
-          "title": "[Candidate]: aweSOM — CPU-accelerated Self-Organizing Map and Statistically Combined Ensemble clustering benchmark (JOSS 2025)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1416",
-          "category": "Tasks",
-          "date": "2026-12-18T18:24:23Z"
-        },
-        {
-          "id": "24005059744",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "joined a discussion",
-          "title": "[Candidate]: aweSOM — CPU-accelerated Self-Organizing Map and Statistically Combined Ensemble clustering benchmark (JOSS 2025)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1416#issuecomment-7849574551",
-          "category": "Discussion",
-          "date": "2026-12-18T18:24:21Z"
-        },
-        {
-          "id": "24002858838",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "opened a task",
-          "title": "[Candidate]: quantile-forest — Heteroscedastic Quantile Regression Forests calibration, sweep, and null benchmark (JOSS 2024)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1450",
-          "category": "Tasks",
-          "date": "2026-12-18T18:02:43Z"
-        },
-        {
-          "id": "24002837861",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "openbotgit[bot]",
-          "avatar": "https://avatars.githubusercontent.com/u/335604065?",
-          "profileUrl": "https://github.com/openbotgit[bot]",
-          "action": "updated a task",
-          "title": "[Candidate]: quantile-forest — Heteroscedastic Quantile Regression Forests calibration, sweep, and null benchmark (JOSS 2024)",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer/issues/1450",
-          "category": "Tasks",
-          "date": "2026-12-18T18:02:36Z"
-        },
-        {
-          "id": "30559920982",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "updated the project",
-          "title": "",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "category": "Development",
-          "date": "2026-12-18T04:49:08Z"
-        },
-        {
-          "id": "30574942988",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "updated the project",
-          "title": "",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "category": "Development",
-          "date": "2026-12-18T02:11:53Z"
-        },
-        {
-          "id": "30573126857",
-          "project": "akoflow-community-explorer",
-          "repoUrl": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "actor": "ovvesley",
-          "avatar": "https://avatars.githubusercontent.com/u/12123871?",
-          "profileUrl": "https://github.com/ovvesley",
-          "action": "updated the project",
-          "title": "",
-          "url": "https://github.com/UFFeScience/akoflow-community-explorer",
-          "category": "Development",
-          "date": "2026-12-17T19:40:10Z"
         }
       ],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:45.718Z"
+      "fetchedAt": "2026-12-24T13:28:23.039Z"
     },
     "PROVGov-SoS": {
       "contributors": [
@@ -6302,8 +6302,8 @@
       "updates": [],
       "contributorsAvailable": true,
       "updatesAvailable": true,
-      "fetchedAt": "2026-12-23T00:06:46.806Z"
+      "fetchedAt": "2026-12-24T13:28:24.398Z"
     }
   },
-  "fetchedAt": "2026-12-23T00:06:57.173Z"
+  "fetchedAt": "2026-12-24T13:28:37.669Z"
 }
