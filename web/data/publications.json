@@ -2,6 +2,36 @@
   "version": 1,
   "posts": [
     {
+      "id": "7542612511804710912",
+      "originalPostId": "7542564824657068032",
+      "slug": "we-re-happy-to-announce-the-first-public-release-of-akoflow-https-akoflow-c-7542612511804710912",
+      "title": "We're happy to announce the first public release of AkôFlow (https://akoflow.com/), an open-source engine for modeling and running containerized scientific workflows across the computing continuum.",
+      "text": "We're happy to announce the first public release of AkôFlow (https://akoflow.com/), an open-source engine for modeling and running containerized scientific workflows across the computing continuum.\n\nWith AkôFlow, you describe your workflow once in YAML and run it on a laptop, a Kubernetes cluster, in the cloud, or on an HPC system. Every task runs in its own container, and AkôFlow manages the dependencies between tasks, runs them in parallel, and captures provenance along the way.\n\nWorkflows can also be shared through AkôHub (https://hub.akoflow.com), where the specification, data, and containers stay together so that others can reuse and build on them.\n\nAkôFlow has already been used in astronomy, supporting outlier detection in very large catalogs of the Dark Energy Survey (DES).\n\nAkôFlow was developed by the UFFeScience Research Group at the Institute of Computing, Universidade Federal Fluminense. If you're running scientific workflows in containers, we'd love to see what you build with it.\n\nExplore the documentation on the website (https://lnkd.in/dStxfxxq), and find the source code on GitHub (https://lnkd.in/daT4cNqc).\n\n#ScientificWorkflows #OpenSource #Kubernetes #HPC #eScience #Reproducibility",
+      "date": "2026-12-26T15:29:17.778Z",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7542564824657068032",
+      "tag": "Compartilhamento",
+      "author": {
+        "name": "UFFeScience Research Group",
+        "url": "https://www.linkedin.com/company/uffescience-research-group/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A108867601",
+        "remoteAvatar": null
+      },
+      "originalAuthor": {
+        "name": "Daniel de Oliveira",
+        "url": "https://www.linkedin.com/in/daniel-de-oliveira-b258368?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAGMAc0BuDR8x4UBegJLJ-QzoeFi5jkDjQA"
+      },
+      "sourceIds": [
+        "group"
+      ],
+      "remoteImages": [],
+      "images": [],
+      "cover": null,
+      "engagement": {
+        "likes": 35,
+        "comments": 0,
+        "shares": 6
+      }
+    },
+    {
       "id": "7542565070724157440",
       "originalPostId": "7542564886501830656",
       "slug": "we-re-happy-to-announce-the-first-public-release-of-akoflow-https-akoflow-c-7542565070724157440",
@@ -23,9 +53,9 @@
       "images": [],
       "cover": null,
       "engagement": {
-        "likes": 1,
+        "likes": 35,
         "comments": 0,
-        "shares": 0
+        "shares": 6
       }
     },
     {
@@ -55,7 +85,7 @@
       ],
       "cover": "/media/34f4034cb4bc86fa6822fd106b2b.jpg",
       "engagement": {
-        "likes": 29,
+        "likes": 30,
         "comments": 0,
         "shares": 2
       }
@@ -75,7 +105,7 @@
         "remoteAvatar": null
       },
       "originalAuthor": {
-        "name": "Wesley Ferreira",
+        "name": "Wes Ferreira",
         "url": "https://www.linkedin.com/in/ovvesley?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABn7ED4B8K3WUKjPQeji38uOFC_Il0Iii0A"
       },
       "sourceIds": [
@@ -91,8 +121,8 @@
       ],
       "cover": "/media/28bd1adedc6caab2b6bfacdd34e9.jpg",
       "engagement": {
-        "likes": 43,
-        "comments": 1,
+        "likes": 44,
+        "comments": 2,
         "shares": 1
       }
     },
@@ -5004,14 +5034,14 @@
       "id": "group",
       "name": "UFFeScience Research Group",
       "url": "https://www.linkedin.com/company/uffescience-research-group",
-      "runId": "ZBRwYiwOSQ3ag8rGK",
-      "datasetId": "R9O5spoe1CAsITqcF",
-      "collectedAt": "2026-12-26T12:25:48.088Z",
+      "runId": "xidq8dIqoCMXzfl1T",
+      "datasetId": "9a2jD4GpV3SxfSwFs",
+      "collectedAt": "2026-12-26T16:56:09.704Z",
       "status": "success",
-      "received": 11,
+      "received": 12,
       "limitReached": false
     }
   ],
-  "lastCheckedAt": "2026-12-26T12:25:52.073Z",
-  "lastCollectedAt": "2026-12-26T12:25:48.088Z"
+  "lastCheckedAt": "2026-12-26T16:56:11.253Z",
+  "lastCollectedAt": "2026-12-26T16:56:09.704Z"
 }
