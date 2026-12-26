@@ -2,6 +2,33 @@
   "version": 1,
   "posts": [
     {
+      "id": "7542565070724157440",
+      "originalPostId": "7542564886501830656",
+      "slug": "we-re-happy-to-announce-the-first-public-release-of-akoflow-https-akoflow-c-7542565070724157440",
+      "title": "We're happy to announce the first public release of AkôFlow (https://akoflow.com/), an open-source engine for modeling and running containerized scientific workflows across the computing continuum.",
+      "text": "We're happy to announce the first public release of AkôFlow (https://akoflow.com/), an open-source engine for modeling and running containerized scientific workflows across the computing continuum.\n\nWith AkôFlow, you describe your workflow once in YAML and run it on a laptop, a Kubernetes cluster, in the cloud, or on an HPC system. Every task runs in its own container, and AkôFlow manages the dependencies between tasks, runs them in parallel, and captures provenance along the way.\n\nWorkflows can also be shared through AkôHub (https://hub.akoflow.com), where the specification, data, and containers stay together so that others can reuse and build on them.\n\nAkôFlow has already been used in astronomy, supporting outlier detection in very large catalogs of the Dark Energy Survey (DES).\n\nAkôFlow was developed by the UFFeScience Research Group at the Institute of Computing, Universidade Federal Fluminense. If you're running scientific workflows in containers, we'd love to see what you build with it.\n\nExplore the documentation on the website (https://lnkd.in/dStxfxxq), and find the source code on GitHub (https://lnkd.in/daT4cNqc).\n\n#ScientificWorkflows #OpenSource #Kubernetes #HPC #eScience #Reproducibility",
+      "date": "2026-12-26T12:20:46.943Z",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7542564824657068032",
+      "tag": "Publicação",
+      "author": {
+        "name": "Daniel de Oliveira",
+        "url": "https://www.linkedin.com/in/daniel-de-oliveira-b258368?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAGMAc0BuDR8x4UBegJLJ-QzoeFi5jkDjQA",
+        "remoteAvatar": null
+      },
+      "originalAuthor": null,
+      "sourceIds": [
+        "group"
+      ],
+      "remoteImages": [],
+      "images": [],
+      "cover": null,
+      "engagement": {
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
       "id": "7541856711230431233",
       "originalPostId": "7541856711230431233",
       "slug": "feliz-natal-do-uffescience-research-group-7541856711230431233",
@@ -28,9 +55,9 @@
       ],
       "cover": "/media/34f4034cb4bc86fa6822fd106b2b.jpg",
       "engagement": {
-        "likes": 2,
+        "likes": 29,
         "comments": 0,
-        "shares": 1
+        "shares": 2
       }
     },
     {
@@ -64,7 +91,7 @@
       ],
       "cover": "/media/28bd1adedc6caab2b6bfacdd34e9.jpg",
       "engagement": {
-        "likes": 38,
+        "likes": 43,
         "comments": 1,
         "shares": 1
       }
@@ -4977,14 +5004,14 @@
       "id": "group",
       "name": "UFFeScience Research Group",
       "url": "https://www.linkedin.com/company/uffescience-research-group",
-      "runId": "zuRdLG6Ar5dcVfrKG",
-      "datasetId": "DTTUW0fIEFIj7qSVx",
-      "collectedAt": "2026-12-24T13:28:46.367Z",
+      "runId": "ZBRwYiwOSQ3ag8rGK",
+      "datasetId": "R9O5spoe1CAsITqcF",
+      "collectedAt": "2026-12-26T12:25:48.088Z",
       "status": "success",
-      "received": 10,
+      "received": 11,
       "limitReached": false
     }
   ],
-  "lastCheckedAt": "2026-12-24T13:28:51.473Z",
-  "lastCollectedAt": "2026-12-24T13:28:46.367Z"
+  "lastCheckedAt": "2026-12-26T12:25:52.073Z",
+  "lastCollectedAt": "2026-12-26T12:25:48.088Z"
 }
