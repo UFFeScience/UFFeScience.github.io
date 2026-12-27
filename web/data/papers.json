@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-26T16:56:05.345878+00:00",
-  "lattesUpdatedAt": "2026-10-08",
-  "sourceSha256": "221d05d038e447d07557d0747b1979d81d3a09b4e682ad203b01c41e84a55d42",
+  "fetchedAt": "2026-12-27T19:08:48.391900+00:00",
+  "lattesUpdatedAt": "2026-12-11",
+  "sourceSha256": "e1d3fdf7ce8550894bc800a22c99509989e425cb56567f86b88a3bdaa006e267",
   "papers": [
     {
       "kind": "journal",
@@ -118,6 +118,43 @@
     },
     {
       "kind": "conference",
+      "title": "Autark in Action: Building Serverless Prototypes of Urban Visual Analytics Systems",
+      "year": 2026,
+      "authors": [
+        {
+          "name": "RULFF, JOÃO"
+        },
+        {
+          "name": "ALEXANDRE, LUCAS"
+        },
+        {
+          "name": "SOUZA, TALISSON"
+        },
+        {
+          "name": "MOREIRA, GUSTAVO"
+        },
+        {
+          "name": "DE OLIVEIRA, DANIEL",
+          "me": true
+        },
+        {
+          "name": "DORAISWAMY, HARISH"
+        },
+        {
+          "name": "MIRANDA, FABIO"
+        },
+        {
+          "name": "SILVA, CLAUDIO"
+        },
+        {
+          "name": "LAGE, MARCOS"
+        }
+      ],
+      "venue": "2026 39th SIBGRAPI Conference on Graphics, Patterns and Images (SIBGRAPI)",
+      "url": "https://doi.org/10.1109/SIBGRAPI72550.2026.11799078"
+    },
+    {
+      "kind": "conference",
       "title": "Beyond Toxicity: Evaluating Language Models for Ableism Detection in Online Social Media",
       "year": 2026,
       "authors": [
@@ -125,24 +162,24 @@
           "name": "AMORIM, ANNIE"
         },
         {
-          "name": "ASSIS, G."
+          "name": "ASSIS, GABRIEL"
         },
         {
-          "name": "PIMENTA, D."
+          "name": "PIMENTA, DANIELE"
         },
         {
-          "name": "PINA, D."
+          "name": "PINA, DÉBORA"
         },
         {
-          "name": "PAES, A."
+          "name": "PAES, ALINE"
         },
         {
-          "name": "OLIVEIRA, D.",
+          "name": "OLIVEIRA, DANIEL DE",
           "me": true
         }
       ],
-      "venue": "XIV Symposium on Knowledge Discovery, Mining and Learning (KDMiLe 2026)",
-      "url": null
+      "venue": "Symposium on Knowledge Discovery, Mining and Learning",
+      "url": "https://doi.org/10.5753/kdmile.2026.32055"
     },
     {
       "kind": "conference",
@@ -150,24 +187,24 @@
       "year": 2026,
       "authors": [
         {
-          "name": "WOYAMES, P."
+          "name": "WOYAMES, PAULA"
         },
         {
-          "name": "NEVES, L."
+          "name": "KUNSTMANN, LILIANE"
         },
         {
-          "name": "PINA, D."
+          "name": "PINA, DÉBORA"
         },
         {
-          "name": "MATTOSO, M."
+          "name": "MATTOSO, MARTA"
         },
         {
-          "name": "OLIVEIRA, D.",
+          "name": "OLIVEIRA, DANIEL DE",
           "me": true
         }
       ],
-      "venue": "XXVII Simpósio em Sistemas Computacionais de Alto Desempenho (SSCAD 2026)",
-      "url": null
+      "venue": "Simpósio em Sistemas Computacionais de Alto Desempenho",
+      "url": "https://doi.org/10.5753/sscad.2026.34933"
     },
     {
       "kind": "conference",
@@ -259,33 +296,33 @@
       "year": 2026,
       "authors": [
         {
-          "name": "MOURA, V."
+          "name": "MOURA, VALESCA"
         },
         {
-          "name": "GUEROUDJI, A."
+          "name": "GUEROUDJI, AMAL"
         },
         {
-          "name": "ROSENDO, D."
+          "name": "ROSENDO, DANIEL"
         },
         {
-          "name": "CLIFFORD, B."
+          "name": "CLIFFORD, BEN"
         },
         {
-          "name": "CHARD, K."
+          "name": "CHARD, KYLE"
         },
         {
-          "name": "SILVA, R. F."
+          "name": "SILVA, RAFAEL FERREIRA DA"
         },
         {
-          "name": "OLIVEIRA, D.",
+          "name": "OLIVEIRA, DANIEL DE",
           "me": true
         },
         {
           "name": "SOUZA, RENAN"
         }
       ],
-      "venue": "2nd Workshop on Workflows, Intelligent Scientific Data, and Optimization for Automated Management (WISDOM 2026), co-located with the 22nd IEEE International Conference on eScience",
-      "url": null
+      "venue": "2026 IEEE International Conference on eScience (eScience)",
+      "url": "https://doi.org/10.1109/eScience70237.2026.00157"
     },
     {
       "kind": "conference",
@@ -423,7 +460,7 @@
         }
       ],
       "venue": "The 1st International Workshop on Agentic AI for HPC (AgenticAI4HPC'26)",
-      "url": null
+      "url": "https://doi.org/10.1109/SCW72768.2026.00161"
     },
     {
       "kind": "accepted",
@@ -448,7 +485,7 @@
         }
       ],
       "venue": "Journal of Information and Data Management - JIDM",
-      "url": null
+      "url": "https://doi.org/10.5753/jidm.2026.7730"
     },
     {
       "kind": "conference",
@@ -553,30 +590,30 @@
       "year": 2026,
       "authors": [
         {
-          "name": "FERREIRA, L."
+          "name": "FERREIRA, LEONARDO"
         },
         {
-          "name": "RULFF, O. L."
+          "name": "RULFF, JOÃO"
         },
         {
           "name": "HOSSEINI, MARYAM"
         },
         {
-          "name": "PAES, A."
+          "name": "PAES, ALINE"
         },
         {
-          "name": "OLIVEIRA, D.",
+          "name": "DE OLIVEIRA, DANIEL",
           "me": true
         },
         {
           "name": "MIRANDA, FABIO"
         },
         {
-          "name": "LAGE, M."
+          "name": "LAGE, MARCOS"
         }
       ],
-      "venue": "Brazilian Symposium on Computer Graphics and Image Processing (SIBGRAPI 2026)",
-      "url": null
+      "venue": "2026 39th SIBGRAPI Conference on Graphics, Patterns and Images (SIBGRAPI)",
+      "url": "https://doi.org/10.1109/SIBGRAPI72550.2026.11799098"
     },
     {
       "kind": "conference",
@@ -704,7 +741,7 @@
         }
       ],
       "venue": "Journal of Information and Data Management - JIDM",
-      "url": null
+      "url": "https://doi.org/10.5753/jidm.2026.7421"
     },
     {
       "kind": "conference",
@@ -2474,7 +2511,7 @@
           "me": true
         }
       ],
-      "venue": "BreSci 2023  XVII Brazilian e-Science Workshop",
+      "venue": "BreSci 2023 ? XVII Brazilian e-Science Workshop",
       "url": "https://doi.org/10.5753/bresci.2023.234110"
     },
     {
@@ -4590,7 +4627,7 @@
           "name": "VALDURIEZ, P."
         }
       ],
-      "venue": "35ème Conférence sur la Gestion de Données  Principes, Technologies et Applications",
+      "venue": "35ème Conférence sur la Gestion de Données ? Principes, Technologies et Applications",
       "url": null
     },
     {
@@ -6703,7 +6740,7 @@
           "me": true
         }
       ],
-      "venue": "I Escola Regional de Sistemas de Informação  RJ (ERSI-RJ 2014)",
+      "venue": "I Escola Regional de Sistemas de Informação ? RJ (ERSI-RJ 2014)",
       "url": null
     },
     {

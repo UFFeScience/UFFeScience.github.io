@@ -26,9 +26,9 @@
       "images": [],
       "cover": null,
       "engagement": {
-        "likes": 35,
+        "likes": 101,
         "comments": 0,
-        "shares": 6
+        "shares": 10
       }
     },
     {
@@ -53,9 +53,9 @@
       "images": [],
       "cover": null,
       "engagement": {
-        "likes": 35,
+        "likes": 101,
         "comments": 0,
-        "shares": 6
+        "shares": 10
       }
     },
     {
@@ -85,7 +85,7 @@
       ],
       "cover": "/media/34f4034cb4bc86fa6822fd106b2b.jpg",
       "engagement": {
-        "likes": 30,
+        "likes": 33,
         "comments": 0,
         "shares": 2
       }
@@ -121,7 +121,7 @@
       ],
       "cover": "/media/28bd1adedc6caab2b6bfacdd34e9.jpg",
       "engagement": {
-        "likes": 44,
+        "likes": 47,
         "comments": 2,
         "shares": 1
       }
@@ -157,7 +157,7 @@
       ],
       "cover": "/media/ca9eca43ddf1f0c9e9face7be15a.jpg",
       "engagement": {
-        "likes": 26,
+        "likes": 28,
         "comments": 1,
         "shares": 2
       }
@@ -5034,14 +5034,14 @@
       "id": "group",
       "name": "UFFeScience Research Group",
       "url": "https://www.linkedin.com/company/uffescience-research-group",
-      "runId": "xidq8dIqoCMXzfl1T",
-      "datasetId": "9a2jD4GpV3SxfSwFs",
-      "collectedAt": "2026-12-26T16:56:09.704Z",
+      "runId": "3b5FzBuFB8gabfFc2",
+      "datasetId": "87oycrrSRxOKzd6FJ",
+      "collectedAt": "2026-12-27T19:08:55.457Z",
       "status": "success",
-      "received": 12,
+      "received": 11,
       "limitReached": false
     }
   ],
-  "lastCheckedAt": "2026-12-26T16:56:11.253Z",
-  "lastCollectedAt": "2026-12-26T16:56:09.704Z"
+  "lastCheckedAt": "2026-12-27T19:09:00.144Z",
+  "lastCollectedAt": "2026-12-27T19:08:55.457Z"
 }
