@@ -26,9 +26,9 @@
       "images": [],
       "cover": null,
       "engagement": {
-        "likes": 101,
+        "likes": 107,
         "comments": 0,
-        "shares": 10
+        "shares": 11
       }
     },
     {
@@ -53,9 +53,9 @@
       "images": [],
       "cover": null,
       "engagement": {
-        "likes": 101,
+        "likes": 107,
         "comments": 0,
-        "shares": 10
+        "shares": 11
       }
     },
     {
@@ -5034,14 +5034,14 @@
       "id": "group",
       "name": "UFFeScience Research Group",
       "url": "https://www.linkedin.com/company/uffescience-research-group",
-      "runId": "3b5FzBuFB8gabfFc2",
-      "datasetId": "87oycrrSRxOKzd6FJ",
-      "collectedAt": "2026-12-27T19:08:55.457Z",
+      "runId": "ZdtrLr3O3Ff1V4VGI",
+      "datasetId": "8wRLeZAdUIenDYIFu",
+      "collectedAt": "2026-12-28T13:00:57.196Z",
       "status": "success",
       "received": 11,
       "limitReached": false
     }
   ],
-  "lastCheckedAt": "2026-12-27T19:09:00.144Z",
-  "lastCollectedAt": "2026-12-27T19:08:55.457Z"
+  "lastCheckedAt": "2026-12-28T13:01:01.895Z",
+  "lastCollectedAt": "2026-12-28T13:00:57.196Z"
 }
